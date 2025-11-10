@@ -1,0 +1,1001 @@
+payment_id,user_id,user_name,category,amount,due_date,payment_date,status,late_fee,payment_method,city
+PAY_000001,USER_0071,Linda Jones,Phone,66.33,2024-04-09,2024-04-17,Paid,35.01,Credit Card,Dallas
+PAY_000002,USER_0045,David Hernandez,Water,134.78,2024-02-18,2024-02-23,Paid,43.83,Credit Card,Jacksonville
+PAY_000003,USER_0048,Sarah Wilson,Credit Card,308.92,2024-09-12,2024-10-12,Overdue,6.34,Digital Wallet,San Antonio
+PAY_000004,USER_0090,David Johnson,Insurance,116.81,2024-01-04,2024-01-11,Overdue,0,Credit Card,San Diego
+PAY_000005,USER_0020,Robert Lopez,Rent,490.87,2024-05-30,2024-06-08,Overdue,43.57,Cash,Los Angeles
+PAY_000006,USER_0063,Jennifer Smith,Insurance,464.84,2024-11-21,2024-12-13,Overdue,44.4,Debit Card,San Jose
+PAY_000007,USER_0030,Robert Miller,Credit Card,411.96,2025-07-28,2025-08-17,Paid,33.05,Digital Wallet,Chicago
+PAY_000008,USER_0068,James Brown,Insurance,116.97,2024-02-26,2024-03-19,Overdue,5.06,Bank Transfer,Houston
+PAY_000009,USER_0001,Michael Davis,Subscription,478.82,2024-12-23,2024-12-24,Overdue,0,Cash,Chicago
+PAY_000010,USER_0003,James Davis,Internet,105.49,2024-06-23,2024-07-02,Overdue,24.69,Debit Card,Houston
+PAY_000011,USER_0098,Emily Jones,Credit Card,496.06,2025-08-11,2025-08-23,Overdue,18.2,Bank Transfer,Philadelphia
+PAY_000012,USER_0004,James Martinez,Phone,284.91,2025-02-04,2025-02-16,Overdue,35.03,Cash,New York
+PAY_000013,USER_0053,Sarah Lopez,Internet,424.21,2025-01-26,2025-01-31,Paid,49.98,Debit Card,San Diego
+PAY_000014,USER_0030,Robert Miller,Internet,104.51,2024-01-25,2024-02-05,Paid,0,Digital Wallet,Chicago
+PAY_000015,USER_0055,John Johnson,Electricity,64.8,2024-08-04,2024-08-31,Paid,37.93,Bank Transfer,San Antonio
+PAY_000016,USER_0047,Michael Davis,Insurance,269.89,2025-07-10,2025-07-17,Paid,13.93,Credit Card,Austin
+PAY_000017,USER_0069,Sarah Martinez,Credit Card,133.47,2024-07-13,2024-07-17,Paid,22.77,Credit Card,San Jose
+PAY_000018,USER_0016,Lisa Martinez,Water,370.84,2024-04-30,2024-05-08,Paid,0,Debit Card,San Diego
+PAY_000019,USER_0037,David Martinez,Internet,29.34,2025-03-19,2025-04-04,Paid,17.35,Digital Wallet,Austin
+PAY_000020,USER_0022,Lisa Hernandez,Rent,436.79,2024-10-16,2024-11-03,Paid,14.72,Digital Wallet,Austin
+PAY_000021,USER_0021,Linda Jones,Water,357.24,2024-02-08,2024-03-03,Paid,0,Credit Card,San Jose
+PAY_000022,USER_0019,James Brown,Water,72.69,2024-03-18,2024-04-03,Overdue,9.9,Digital Wallet,Philadelphia
+PAY_000023,USER_0023,Lisa Lopez,Water,285.01,2024-11-24,2024-12-24,Paid,17.99,Cash,Jacksonville
+PAY_000024,USER_0098,Emily Jones,Rent,313.98,2025-06-11,2025-07-11,Overdue,37.68,Debit Card,Philadelphia
+PAY_000025,USER_0007,Daniel Rodriguez,Electricity,331.61,2024-06-15,2024-06-17,Overdue,0,Bank Transfer,San Jose
+PAY_000026,USER_0076,Sarah Martinez,Rent,177.27,2025-03-03,2025-03-29,Paid,24.4,Credit Card,San Antonio
+PAY_000027,USER_0060,Maria Martinez,Subscription,358.15,2024-05-06,2024-05-20,Overdue,0,Debit Card,Chicago
+PAY_000028,USER_0031,Maria Johnson,Subscription,25.22,2024-01-01,2024-01-20,Paid,5.8,Debit Card,Houston
+PAY_000029,USER_0063,Jennifer Smith,Insurance,52.33,2024-05-27,2024-06-04,Paid,0,Digital Wallet,San Jose
+PAY_000030,USER_0099,James Miller,Rent,239.94,2024-10-16,2024-11-14,Paid,27.59,Credit Card,San Antonio
+PAY_000031,USER_0009,Maria Williams,Credit Card,23.37,2025-09-11,2025-09-29,Paid,18.12,Credit Card,San Diego
+PAY_000032,USER_0055,John Johnson,Credit Card,487.16,2025-05-22,2025-06-21,Overdue,10.68,Cash,San Antonio
+PAY_000033,USER_0027,David Smith,Subscription,83.4,2025-07-05,2025-07-24,Paid,0,Credit Card,Dallas
+PAY_000034,USER_0057,James Brown,Credit Card,424.03,2025-03-09,2025-03-19,Paid,0,Digital Wallet,New York
+PAY_000035,USER_0025,Michael Jones,Subscription,101.01,2024-04-18,2024-05-11,Paid,0,Bank Transfer,Dallas
+PAY_000036,USER_0051,Jennifer Williams,Subscription,445.13,2024-02-12,2024-03-03,Paid,10.65,Credit Card,Chicago
+PAY_000037,USER_0033,William Johnson,Subscription,294.23,2025-01-19,2025-01-22,Overdue,35.27,Bank Transfer,Phoenix
+PAY_000038,USER_0089,Robert Garcia,Water,486.96,2025-01-14,2025-02-04,Paid,22.32,Debit Card,Chicago
+PAY_000039,USER_0022,Lisa Hernandez,Rent,148.91,2024-05-02,2024-05-04,Paid,0,Bank Transfer,Austin
+PAY_000040,USER_0029,Michael Johnson,Insurance,21.95,2024-01-05,2024-01-14,Overdue,11.1,Cash,San Jose
+PAY_000041,USER_0010,Daniel Wilson,Internet,348.85,2024-10-19,2024-10-30,Overdue,33.51,Bank Transfer,San Diego
+PAY_000042,USER_0038,Maria Williams,Water,76.05,2024-11-30,2024-12-04,Paid,0,Bank Transfer,Los Angeles
+PAY_000043,USER_0076,Sarah Martinez,Insurance,18.43,2024-07-22,2024-07-26,Paid,29.25,Credit Card,San Antonio
+PAY_000044,USER_0010,Daniel Wilson,Credit Card,355.47,2024-09-10,2024-10-01,Overdue,31.4,Cash,San Diego
+PAY_000045,USER_0022,Lisa Hernandez,Credit Card,470.96,2024-03-07,2024-03-18,Overdue,9.83,Digital Wallet,Austin
+PAY_000046,USER_0095,Linda Miller,Electricity,390.83,2025-04-14,2025-04-20,Paid,0,Bank Transfer,Jacksonville
+PAY_000047,USER_0077,Daniel Jones,Rent,107.65,2025-08-07,2025-08-08,Paid,8.05,Debit Card,San Jose
+PAY_000048,USER_0070,Emily Hernandez,Insurance,487.97,2025-09-26,2025-09-30,Overdue,6.2,Bank Transfer,Dallas
+PAY_000049,USER_0086,Jennifer Davis,Water,63.64,2024-04-21,2024-04-24,Paid,21.11,Debit Card,Austin
+PAY_000050,USER_0079,Sarah Martinez,Internet,216.49,2024-06-17,2024-07-06,Paid,22.97,Cash,Houston
+PAY_000051,USER_0099,James Miller,Insurance,392.19,2024-03-22,2024-04-18,Paid,46.64,Credit Card,San Antonio
+PAY_000052,USER_0033,William Johnson,Rent,238.22,2024-12-17,2024-12-26,Paid,0,Cash,Phoenix
+PAY_000053,USER_0092,John Jones,Rent,470.38,2024-02-24,2024-03-04,Overdue,32.5,Cash,Los Angeles
+PAY_000054,USER_0017,Emily Miller,Subscription,430.23,2025-04-04,2025-04-15,Overdue,49.57,Credit Card,Phoenix
+PAY_000055,USER_0085,David Hernandez,Electricity,169.84,2025-03-27,2025-04-06,Overdue,39.48,Bank Transfer,Chicago
+PAY_000056,USER_0042,Jennifer Davis,Electricity,204.44,2024-08-08,2024-08-31,Overdue,16.71,Credit Card,Dallas
+PAY_000057,USER_0016,Lisa Martinez,Rent,85.57,2024-02-07,2024-02-14,Paid,0,Debit Card,San Diego
+PAY_000058,USER_0065,Linda Lopez,Insurance,315.72,2024-09-05,2024-09-14,Paid,33.56,Digital Wallet,Dallas
+PAY_000059,USER_0047,Michael Davis,Subscription,30.36,2025-05-06,2025-05-19,Paid,13.94,Debit Card,Austin
+PAY_000060,USER_0059,Emily Davis,Electricity,150.64,2025-08-26,2025-09-22,Paid,35.25,Digital Wallet,New York
+PAY_000061,USER_0008,James Wilson,Credit Card,33.3,2024-04-16,2024-05-13,Overdue,0,Cash,San Jose
+PAY_000062,USER_0066,Linda Garcia,Insurance,106.92,2025-03-13,2025-04-12,Paid,0,Credit Card,Dallas
+PAY_000063,USER_0098,Emily Jones,Water,148.7,2024-05-03,2024-05-20,Paid,0,Digital Wallet,Philadelphia
+PAY_000064,USER_0096,James Johnson,Credit Card,330.92,2024-09-18,2024-10-13,Overdue,11.95,Debit Card,New York
+PAY_000065,USER_0015,Jennifer Jones,Water,434.56,2024-05-14,2024-05-31,Paid,0,Bank Transfer,San Diego
+PAY_000066,USER_0017,Emily Miller,Internet,131.36,2025-10-19,2025-10-23,Overdue,0,Bank Transfer,Phoenix
+PAY_000067,USER_0014,William Smith,Rent,81.87,2024-04-24,2024-05-08,Overdue,43.24,Digital Wallet,San Antonio
+PAY_000068,USER_0028,Michael Hernandez,Credit Card,437.45,2024-07-05,2024-07-23,Overdue,46.05,Debit Card,Philadelphia
+PAY_000069,USER_0069,Sarah Martinez,Phone,211.13,2024-11-04,2024-11-29,Paid,42.03,Cash,San Jose
+PAY_000070,USER_0013,Robert Lopez,Subscription,162.57,2024-05-10,2024-06-03,Paid,0,Credit Card,New York
+PAY_000071,USER_0087,Jennifer Williams,Water,209.17,2025-04-02,2025-04-06,Paid,42.89,Credit Card,Los Angeles
+PAY_000072,USER_0064,Emily Wilson,Electricity,293.6,2024-09-13,2024-10-07,Paid,0,Cash,Philadelphia
+PAY_000073,USER_0060,Maria Martinez,Insurance,20.29,2025-05-21,2025-06-13,Paid,0,Bank Transfer,Chicago
+PAY_000074,USER_0072,Jane Miller,Internet,311.83,2024-03-05,2024-03-13,Overdue,5.43,Debit Card,Jacksonville
+PAY_000075,USER_0059,Emily Davis,Water,465.88,2024-04-08,2024-04-09,Overdue,0,Digital Wallet,New York
+PAY_000076,USER_0052,John Wilson,Subscription,299.17,2024-05-28,2024-06-20,Paid,42.61,Bank Transfer,Dallas
+PAY_000077,USER_0098,Emily Jones,Electricity,319.55,2025-10-09,2025-10-27,Overdue,41.16,Bank Transfer,Philadelphia
+PAY_000078,USER_0067,Robert Hernandez,Credit Card,137.55,2024-10-06,2024-10-16,Overdue,0,Cash,San Antonio
+PAY_000079,USER_0097,Linda Brown,Phone,460.95,2024-01-09,2024-01-17,Paid,48.3,Credit Card,Dallas
+PAY_000080,USER_0082,Emily Wilson,Phone,128.5,2024-05-10,2024-05-11,Paid,0,Debit Card,Los Angeles
+PAY_000081,USER_0062,Robert Davis,Rent,203.59,2025-08-23,2025-09-05,Paid,42.71,Bank Transfer,San Jose
+PAY_000082,USER_0047,Michael Davis,Water,286.36,2025-04-22,2025-04-30,Overdue,0,Credit Card,Austin
+PAY_000083,USER_0086,Jennifer Davis,Credit Card,78.81,2024-03-22,2024-04-11,Paid,37.23,Bank Transfer,Austin
+PAY_000084,USER_0072,Jane Miller,Internet,61.64,2025-03-01,2025-03-22,Overdue,0,Debit Card,Jacksonville
+PAY_000085,USER_0044,Daniel Martinez,Water,339.96,2024-05-31,2024-06-23,Paid,0,Debit Card,Houston
+PAY_000086,USER_0086,Jennifer Davis,Subscription,324.33,2025-05-12,2025-06-07,Paid,43.71,Cash,Austin
+PAY_000087,USER_0043,William Miller,Subscription,90.68,2025-03-06,2025-03-12,Paid,36.17,Credit Card,Chicago
+PAY_000088,USER_0015,Jennifer Jones,Rent,134.61,2025-06-20,2025-06-28,Paid,23.95,Credit Card,San Diego
+PAY_000089,USER_0013,Robert Lopez,Rent,343.28,2024-09-15,2024-10-01,Paid,33.85,Credit Card,New York
+PAY_000090,USER_0012,Lisa Williams,Phone,17.29,2025-09-21,2025-09-25,Overdue,27.6,Digital Wallet,Jacksonville
+PAY_000091,USER_0024,Michael Johnson,Electricity,99.93,2025-09-19,2025-09-28,Paid,34.7,Bank Transfer,Los Angeles
+PAY_000092,USER_0056,Lisa Miller,Internet,476.96,2024-01-03,2024-01-26,Overdue,0,Bank Transfer,Philadelphia
+PAY_000093,USER_0026,James Hernandez,Phone,451.41,2025-01-23,2025-01-26,Paid,47.62,Bank Transfer,San Jose
+PAY_000094,USER_0071,Linda Jones,Electricity,365.27,2025-01-13,2025-02-02,Paid,0,Debit Card,Dallas
+PAY_000095,USER_0075,Jane Hernandez,Electricity,267.08,2024-05-26,2024-05-31,Overdue,42.38,Credit Card,San Antonio
+PAY_000096,USER_0091,Jennifer Garcia,Credit Card,210.23,2024-10-07,2024-10-20,Paid,45.57,Credit Card,Philadelphia
+PAY_000097,USER_0032,Daniel Martinez,Subscription,232.57,2025-10-06,2025-10-30,Paid,46.07,Cash,Phoenix
+PAY_000098,USER_0004,James Martinez,Water,238.68,2025-02-06,2025-03-03,Paid,0,Debit Card,New York
+PAY_000099,USER_0043,William Miller,Subscription,135.15,2025-02-15,2025-02-19,Paid,0,Credit Card,Chicago
+PAY_000100,USER_0038,Maria Williams,Subscription,205.83,2025-02-05,2025-02-17,Overdue,39.6,Bank Transfer,Los Angeles
+PAY_000101,USER_0063,Jennifer Smith,Rent,240.21,2025-08-13,2025-08-19,Overdue,5.84,Bank Transfer,San Jose
+PAY_000102,USER_0033,William Johnson,Electricity,364.91,2023-12-11,2024-01-09,Paid,39.19,Cash,Phoenix
+PAY_000103,USER_0037,David Martinez,Phone,235.59,2025-02-27,2025-03-20,Overdue,44.72,Cash,Austin
+PAY_000104,USER_0092,John Jones,Water,126.02,2024-05-22,2024-05-27,Overdue,7.85,Cash,Los Angeles
+PAY_000105,USER_0039,John Lopez,Insurance,208.19,2024-09-01,2024-09-20,Overdue,0,Debit Card,Houston
+PAY_000106,USER_0013,Robert Lopez,Subscription,254.44,2025-04-12,2025-04-16,Paid,0,Debit Card,New York
+PAY_000107,USER_0043,William Miller,Water,211.99,2024-05-02,2024-05-25,Overdue,13.82,Debit Card,Chicago
+PAY_000108,USER_0067,Robert Hernandez,Electricity,195.58,2025-01-18,2025-01-28,Paid,9.92,Bank Transfer,San Antonio
+PAY_000109,USER_0096,James Johnson,Credit Card,277.21,2025-04-08,2025-04-18,Paid,19.64,Digital Wallet,New York
+PAY_000110,USER_0089,Robert Garcia,Electricity,486.97,2025-01-24,2025-02-13,Overdue,0,Debit Card,Chicago
+PAY_000111,USER_0092,John Jones,Insurance,436.64,2024-02-15,2024-03-05,Paid,8.93,Cash,Los Angeles
+PAY_000112,USER_0046,Emily Garcia,Phone,37.62,2024-03-01,2024-03-17,Overdue,0,Bank Transfer,Austin
+PAY_000113,USER_0035,Linda Hernandez,Credit Card,304.5,2024-01-07,2024-01-23,Overdue,17.3,Bank Transfer,Dallas
+PAY_000114,USER_0052,John Wilson,Insurance,37.14,2024-04-23,2024-05-07,Paid,0,Debit Card,Dallas
+PAY_000115,USER_0038,Maria Williams,Internet,407.8,2024-08-11,2024-08-27,Overdue,0,Debit Card,Los Angeles
+PAY_000116,USER_0011,Daniel Hernandez,Subscription,450.76,2024-07-10,2024-07-16,Overdue,14.26,Credit Card,Jacksonville
+PAY_000117,USER_0077,Daniel Jones,Water,475.88,2024-11-24,2024-12-08,Overdue,38.18,Cash,San Jose
+PAY_000118,USER_0021,Linda Jones,Water,383.99,2024-11-04,2024-11-24,Overdue,8.61,Cash,San Jose
+PAY_000119,USER_0089,Robert Garcia,Credit Card,467.77,2024-06-17,2024-06-20,Paid,25.22,Credit Card,Chicago
+PAY_000120,USER_0065,Linda Lopez,Electricity,387.61,2024-12-28,2025-01-14,Paid,48.57,Digital Wallet,Dallas
+PAY_000121,USER_0092,John Jones,Insurance,40.2,2024-09-12,2024-10-05,Paid,38.33,Digital Wallet,Los Angeles
+PAY_000122,USER_0045,David Hernandez,Water,275.79,2024-02-19,2024-03-12,Overdue,19.22,Bank Transfer,Jacksonville
+PAY_000123,USER_0082,Emily Wilson,Water,212.09,2025-06-15,2025-06-26,Overdue,23.25,Credit Card,Los Angeles
+PAY_000124,USER_0017,Emily Miller,Electricity,187.52,2025-10-10,2025-10-23,Overdue,49.99,Bank Transfer,Phoenix
+PAY_000125,USER_0021,Linda Jones,Phone,164.03,2025-01-26,2025-02-20,Paid,18.52,Credit Card,San Jose
+PAY_000126,USER_0062,Robert Davis,Internet,422.11,2024-05-09,2024-05-27,Paid,0,Bank Transfer,San Jose
+PAY_000127,USER_0054,Sarah Wilson,Water,181.46,2025-01-24,2025-02-11,Paid,0,Cash,Los Angeles
+PAY_000128,USER_0098,Emily Jones,Water,407.27,2024-06-04,2024-06-08,Paid,30.33,Cash,Philadelphia
+PAY_000129,USER_0052,John Wilson,Credit Card,452.63,2025-05-08,2025-05-31,Overdue,5.59,Bank Transfer,Dallas
+PAY_000130,USER_0066,Linda Garcia,Subscription,423.82,2025-01-04,2025-01-24,Overdue,41.53,Digital Wallet,Dallas
+PAY_000131,USER_0077,Daniel Jones,Credit Card,149.46,2024-08-22,2024-09-15,Overdue,38.02,Cash,San Jose
+PAY_000132,USER_0020,Robert Lopez,Rent,154.21,2024-12-19,2024-12-23,Overdue,0,Digital Wallet,Los Angeles
+PAY_000133,USER_0014,William Smith,Water,497.86,2024-07-01,2024-07-07,Overdue,29.91,Bank Transfer,San Antonio
+PAY_000134,USER_0071,Linda Jones,Phone,10.77,2024-12-11,2024-12-27,Overdue,0,Debit Card,Dallas
+PAY_000135,USER_0086,Jennifer Davis,Credit Card,374.51,2024-05-02,2024-05-29,Overdue,47.7,Bank Transfer,Austin
+PAY_000136,USER_0035,Linda Hernandez,Credit Card,474.61,2025-07-19,2025-08-15,Paid,10.91,Credit Card,Dallas
+PAY_000137,USER_0039,John Lopez,Rent,161.32,2024-08-11,2024-08-15,Paid,33.69,Debit Card,Houston
+PAY_000138,USER_0006,David Johnson,Rent,120.1,2024-01-25,2024-02-05,Paid,14.53,Cash,Austin
+PAY_000139,USER_0039,John Lopez,Credit Card,73.14,2025-09-06,2025-09-13,Paid,29.13,Cash,Houston
+PAY_000140,USER_0067,Robert Hernandez,Credit Card,264.04,2025-06-08,2025-06-09,Overdue,12.97,Bank Transfer,San Antonio
+PAY_000141,USER_0059,Emily Davis,Subscription,420.21,2025-04-08,2025-04-14,Paid,36.74,Bank Transfer,New York
+PAY_000142,USER_0082,Emily Wilson,Rent,233.33,2025-04-28,2025-05-28,Overdue,35.48,Credit Card,Los Angeles
+PAY_000143,USER_0041,Maria Johnson,Subscription,317.85,2024-06-26,2024-07-11,Paid,29.94,Cash,San Diego
+PAY_000144,USER_0089,Robert Garcia,Subscription,109.71,2024-10-18,2024-11-03,Paid,6.21,Debit Card,Chicago
+PAY_000145,USER_0082,Emily Wilson,Subscription,495.72,2025-04-11,2025-05-01,Overdue,0,Debit Card,Los Angeles
+PAY_000146,USER_0031,Maria Johnson,Internet,105.03,2024-05-18,2024-06-04,Overdue,18.78,Cash,Houston
+PAY_000147,USER_0066,Linda Garcia,Credit Card,212.47,2025-09-15,2025-09-25,Overdue,18.13,Digital Wallet,Dallas
+PAY_000148,USER_0097,Linda Brown,Insurance,341.78,2025-01-08,2025-01-22,Paid,47.25,Debit Card,Dallas
+PAY_000149,USER_0008,James Wilson,Credit Card,319.38,2024-01-15,2024-01-30,Paid,0,Cash,San Jose
+PAY_000150,USER_0041,Maria Johnson,Water,63.15,2024-02-15,2024-02-27,Paid,44.18,Credit Card,San Diego
+PAY_000151,USER_0034,James Wilson,Electricity,333.14,2025-06-09,2025-06-25,Paid,41.52,Bank Transfer,Los Angeles
+PAY_000152,USER_0064,Emily Wilson,Water,36.38,2024-12-12,2025-01-08,Paid,41.85,Credit Card,Philadelphia
+PAY_000153,USER_0036,Emily Davis,Rent,461.46,2024-07-23,2024-07-27,Paid,11.64,Digital Wallet,Phoenix
+PAY_000154,USER_0002,Robert Rodriguez,Subscription,156.34,2024-07-02,2024-07-05,Paid,28.19,Credit Card,Houston
+PAY_000155,USER_0088,Michael Miller,Water,129.22,2024-11-30,2024-12-10,Overdue,0,Debit Card,Jacksonville
+PAY_000156,USER_0040,Maria Johnson,Credit Card,38.23,2025-05-11,2025-05-14,Overdue,13.87,Cash,Houston
+PAY_000157,USER_0029,Michael Johnson,Rent,131.21,2025-05-24,2025-06-08,Overdue,14.6,Debit Card,San Jose
+PAY_000158,USER_0013,Robert Lopez,Internet,149.15,2025-07-22,2025-07-27,Overdue,20.36,Bank Transfer,New York
+PAY_000159,USER_0009,Maria Williams,Water,352.49,2025-07-02,2025-07-12,Overdue,0,Cash,San Diego
+PAY_000160,USER_0016,Lisa Martinez,Credit Card,257.32,2024-03-30,2024-04-23,Paid,0,Digital Wallet,San Diego
+PAY_000161,USER_0059,Emily Davis,Insurance,29.37,2025-04-01,2025-05-01,Overdue,39.63,Bank Transfer,New York
+PAY_000162,USER_0064,Emily Wilson,Credit Card,76.71,2024-05-11,2024-06-01,Overdue,0,Cash,Philadelphia
+PAY_000163,USER_0037,David Martinez,Electricity,212.19,2025-06-06,2025-07-03,Paid,45.89,Debit Card,Austin
+PAY_000164,USER_0048,Sarah Wilson,Credit Card,456.72,2025-01-08,2025-02-02,Overdue,29.56,Credit Card,San Antonio
+PAY_000165,USER_0066,Linda Garcia,Insurance,162.29,2024-11-19,2024-12-05,Paid,0,Debit Card,Dallas
+PAY_000166,USER_0048,Sarah Wilson,Credit Card,103.24,2024-08-03,2024-08-08,Paid,29.78,Bank Transfer,San Antonio
+PAY_000167,USER_0012,Lisa Williams,Rent,395.53,2024-06-19,2024-07-10,Overdue,0,Digital Wallet,Jacksonville
+PAY_000168,USER_0059,Emily Davis,Electricity,157.69,2025-08-02,2025-08-13,Paid,21.39,Debit Card,New York
+PAY_000169,USER_0010,Daniel Wilson,Subscription,153.9,2023-12-09,2024-01-01,Paid,12.5,Digital Wallet,San Diego
+PAY_000170,USER_0001,Michael Davis,Electricity,468.9,2024-10-24,2024-11-02,Paid,0,Bank Transfer,Chicago
+PAY_000171,USER_0096,James Johnson,Water,461.71,2024-08-15,2024-08-17,Paid,0,Digital Wallet,New York
+PAY_000172,USER_0043,William Miller,Credit Card,353.8,2025-09-13,2025-10-09,Paid,0,Bank Transfer,Chicago
+PAY_000173,USER_0027,David Smith,Insurance,419.83,2025-01-01,2025-01-29,Paid,24.5,Cash,Dallas
+PAY_000174,USER_0038,Maria Williams,Phone,175.77,2025-08-02,2025-08-20,Overdue,24.84,Bank Transfer,Los Angeles
+PAY_000175,USER_0076,Sarah Martinez,Water,321.88,2024-09-18,2024-10-04,Paid,0,Cash,San Antonio
+PAY_000176,USER_0010,Daniel Wilson,Credit Card,354.9,2024-09-27,2024-10-07,Paid,0,Credit Card,San Diego
+PAY_000177,USER_0030,Robert Miller,Rent,439.79,2025-09-13,2025-09-19,Paid,44.38,Debit Card,Chicago
+PAY_000178,USER_0002,Robert Rodriguez,Subscription,321.1,2025-04-09,2025-04-17,Overdue,0,Debit Card,Houston
+PAY_000179,USER_0002,Robert Rodriguez,Credit Card,99.95,2025-10-30,2025-11-01,Paid,7.05,Digital Wallet,Houston
+PAY_000180,USER_0031,Maria Johnson,Internet,151.9,2024-02-25,2024-03-19,Overdue,49.78,Digital Wallet,Houston
+PAY_000181,USER_0049,Sarah Smith,Credit Card,266.13,2024-11-23,2024-12-08,Paid,27.4,Digital Wallet,San Jose
+PAY_000182,USER_0069,Sarah Martinez,Credit Card,236.96,2025-06-13,2025-06-29,Paid,42.91,Cash,San Jose
+PAY_000183,USER_0033,William Johnson,Internet,266.85,2024-09-24,2024-10-11,Paid,0,Credit Card,Phoenix
+PAY_000184,USER_0071,Linda Jones,Credit Card,334.91,2024-02-13,2024-03-09,Paid,0,Bank Transfer,Dallas
+PAY_000185,USER_0081,Sarah Rodriguez,Subscription,382.06,2024-02-23,2024-03-01,Overdue,23.09,Credit Card,Dallas
+PAY_000186,USER_0100,Jane Smith,Electricity,104.14,2024-06-27,2024-07-13,Overdue,25.45,Debit Card,Dallas
+PAY_000187,USER_0007,Daniel Rodriguez,Rent,351.51,2024-01-21,2024-02-02,Paid,21.06,Cash,San Jose
+PAY_000188,USER_0034,James Wilson,Internet,79.79,2025-02-02,2025-02-15,Overdue,36.33,Cash,Los Angeles
+PAY_000189,USER_0060,Maria Martinez,Subscription,145.58,2024-01-05,2024-01-19,Overdue,0,Debit Card,Chicago
+PAY_000190,USER_0029,Michael Johnson,Credit Card,250.35,2025-10-17,2025-11-04,Overdue,0,Digital Wallet,San Jose
+PAY_000191,USER_0064,Emily Wilson,Water,392.73,2024-10-31,2024-11-03,Overdue,0,Digital Wallet,Philadelphia
+PAY_000192,USER_0073,Sarah Johnson,Insurance,104.16,2024-02-01,2024-02-18,Overdue,45.57,Digital Wallet,Phoenix
+PAY_000193,USER_0040,Maria Johnson,Credit Card,29.44,2024-11-22,2024-12-03,Overdue,0,Cash,Houston
+PAY_000194,USER_0008,James Wilson,Subscription,218.97,2025-10-10,2025-10-27,Paid,0,Digital Wallet,San Jose
+PAY_000195,USER_0085,David Hernandez,Rent,363.25,2025-09-01,2025-09-27,Overdue,31.38,Bank Transfer,Chicago
+PAY_000196,USER_0024,Michael Johnson,Rent,165.32,2024-09-06,2024-10-01,Overdue,18.98,Cash,Los Angeles
+PAY_000197,USER_0083,Linda Davis,Internet,413.01,2025-03-18,2025-04-12,Paid,7.51,Bank Transfer,San Antonio
+PAY_000198,USER_0094,James Davis,Electricity,366.66,2025-01-04,2025-01-31,Paid,38.22,Credit Card,Philadelphia
+PAY_000199,USER_0074,Jennifer Martinez,Credit Card,470.72,2025-05-11,2025-06-10,Paid,0,Cash,Phoenix
+PAY_000200,USER_0047,Michael Davis,Phone,345.69,2025-03-25,2025-03-31,Overdue,0,Debit Card,Austin
+PAY_000201,USER_0032,Daniel Martinez,Credit Card,450.41,2025-09-19,2025-09-22,Paid,7.46,Credit Card,Phoenix
+PAY_000202,USER_0007,Daniel Rodriguez,Internet,458.67,2025-04-22,2025-05-18,Paid,35.24,Digital Wallet,San Jose
+PAY_000203,USER_0009,Maria Williams,Insurance,413.17,2024-01-17,2024-02-15,Overdue,0,Cash,San Diego
+PAY_000204,USER_0095,Linda Miller,Internet,106.01,2025-07-27,2025-07-28,Paid,45.25,Digital Wallet,Jacksonville
+PAY_000205,USER_0075,Jane Hernandez,Water,351.81,2025-04-25,2025-05-15,Paid,48.64,Bank Transfer,San Antonio
+PAY_000206,USER_0020,Robert Lopez,Credit Card,41.96,2024-01-19,2024-02-07,Overdue,28.46,Digital Wallet,Los Angeles
+PAY_000207,USER_0017,Emily Miller,Rent,186.62,2025-01-06,2025-02-02,Overdue,0,Debit Card,Phoenix
+PAY_000208,USER_0012,Lisa Williams,Phone,117.73,2025-03-05,2025-03-08,Overdue,39.44,Bank Transfer,Jacksonville
+PAY_000209,USER_0017,Emily Miller,Rent,385.71,2024-10-31,2024-11-26,Paid,7.58,Cash,Phoenix
+PAY_000210,USER_0014,William Smith,Rent,157.56,2024-08-06,2024-08-13,Paid,42.87,Credit Card,San Antonio
+PAY_000211,USER_0031,Maria Johnson,Electricity,29.34,2024-04-30,2024-05-21,Paid,14.33,Debit Card,Houston
+PAY_000212,USER_0048,Sarah Wilson,Rent,305.92,2024-06-17,2024-07-10,Overdue,0,Digital Wallet,San Antonio
+PAY_000213,USER_0030,Robert Miller,Subscription,238.73,2024-10-31,2024-11-17,Paid,13.49,Digital Wallet,Chicago
+PAY_000214,USER_0089,Robert Garcia,Electricity,487.71,2024-08-24,2024-09-15,Paid,28.27,Bank Transfer,Chicago
+PAY_000215,USER_0021,Linda Jones,Internet,150.65,2024-04-08,2024-04-23,Overdue,29.13,Cash,San Jose
+PAY_000216,USER_0067,Robert Hernandez,Insurance,204.41,2025-10-01,2025-10-04,Overdue,0,Bank Transfer,San Antonio
+PAY_000217,USER_0054,Sarah Wilson,Phone,483.17,2024-07-10,2024-08-02,Overdue,19.39,Credit Card,Los Angeles
+PAY_000218,USER_0097,Linda Brown,Insurance,472.46,2025-09-26,2025-10-01,Paid,43.29,Debit Card,Dallas
+PAY_000219,USER_0027,David Smith,Electricity,450.9,2025-09-15,2025-09-19,Overdue,37.37,Digital Wallet,Dallas
+PAY_000220,USER_0049,Sarah Smith,Subscription,129.36,2024-07-07,2024-07-12,Paid,33.26,Digital Wallet,San Jose
+PAY_000221,USER_0018,Sarah Martinez,Subscription,495.76,2024-07-08,2024-07-19,Paid,25.56,Debit Card,Austin
+PAY_000222,USER_0025,Michael Jones,Phone,282.46,2025-08-04,2025-08-31,Paid,0,Credit Card,Dallas
+PAY_000223,USER_0062,Robert Davis,Internet,440.34,2025-02-19,2025-03-07,Overdue,39.54,Cash,San Jose
+PAY_000224,USER_0091,Jennifer Garcia,Water,486.54,2024-11-09,2024-12-05,Paid,0,Credit Card,Philadelphia
+PAY_000225,USER_0085,David Hernandez,Rent,317.39,2024-01-24,2024-01-28,Paid,0,Bank Transfer,Chicago
+PAY_000226,USER_0025,Michael Jones,Phone,59.62,2025-06-26,2025-07-12,Paid,15.89,Cash,Dallas
+PAY_000227,USER_0049,Sarah Smith,Water,280.79,2025-07-16,2025-07-21,Overdue,16.76,Digital Wallet,San Jose
+PAY_000228,USER_0030,Robert Miller,Electricity,100.5,2024-08-08,2024-08-17,Paid,34.92,Cash,Chicago
+PAY_000229,USER_0018,Sarah Martinez,Credit Card,354.11,2025-10-03,2025-10-12,Overdue,0,Bank Transfer,Austin
+PAY_000230,USER_0002,Robert Rodriguez,Phone,151.18,2024-11-08,2024-11-16,Paid,12.92,Bank Transfer,Houston
+PAY_000231,USER_0013,Robert Lopez,Credit Card,310.0,2024-03-31,2024-04-19,Paid,6.84,Credit Card,New York
+PAY_000232,USER_0037,David Martinez,Rent,206.61,2025-04-11,2025-05-07,Overdue,0,Bank Transfer,Austin
+PAY_000233,USER_0024,Michael Johnson,Rent,322.27,2025-01-17,2025-02-12,Overdue,0,Debit Card,Los Angeles
+PAY_000234,USER_0046,Emily Garcia,Insurance,144.39,2024-02-15,2024-03-02,Overdue,11.53,Bank Transfer,Austin
+PAY_000235,USER_0011,Daniel Hernandez,Subscription,228.84,2024-04-15,2024-04-22,Overdue,47.6,Debit Card,Jacksonville
+PAY_000236,USER_0029,Michael Johnson,Electricity,56.96,2024-11-08,2024-11-22,Paid,27.93,Debit Card,San Jose
+PAY_000237,USER_0018,Sarah Martinez,Credit Card,380.16,2024-11-12,2024-12-03,Paid,0,Credit Card,Austin
+PAY_000238,USER_0099,James Miller,Subscription,463.64,2024-09-23,2024-09-26,Paid,0,Bank Transfer,San Antonio
+PAY_000239,USER_0057,James Brown,Phone,289.0,2024-07-09,2024-08-01,Paid,0,Cash,New York
+PAY_000240,USER_0023,Lisa Lopez,Rent,210.81,2025-02-09,2025-02-26,Overdue,0,Digital Wallet,Jacksonville
+PAY_000241,USER_0093,Michael Garcia,Credit Card,47.54,2025-03-26,2025-04-20,Overdue,11.57,Debit Card,Chicago
+PAY_000242,USER_0092,John Jones,Subscription,255.71,2025-04-06,2025-04-21,Overdue,0,Credit Card,Los Angeles
+PAY_000243,USER_0044,Daniel Martinez,Electricity,230.6,2024-01-12,2024-02-03,Overdue,21.29,Bank Transfer,Houston
+PAY_000244,USER_0087,Jennifer Williams,Electricity,322.93,2024-07-10,2024-08-05,Paid,44.53,Bank Transfer,Los Angeles
+PAY_000245,USER_0045,David Hernandez,Insurance,177.41,2025-01-21,2025-02-03,Overdue,27.74,Digital Wallet,Jacksonville
+PAY_000246,USER_0025,Michael Jones,Water,248.14,2025-02-22,2025-03-23,Overdue,12.69,Debit Card,Dallas
+PAY_000247,USER_0021,Linda Jones,Subscription,392.46,2025-03-24,2025-04-19,Paid,47.9,Bank Transfer,San Jose
+PAY_000248,USER_0027,David Smith,Phone,102.83,2024-09-20,2024-10-12,Paid,0,Credit Card,Dallas
+PAY_000249,USER_0100,Jane Smith,Credit Card,278.25,2024-11-23,2024-12-08,Overdue,41.2,Bank Transfer,Dallas
+PAY_000250,USER_0011,Daniel Hernandez,Insurance,28.98,2024-05-15,2024-06-06,Paid,14.09,Credit Card,Jacksonville
+PAY_000251,USER_0024,Michael Johnson,Water,297.76,2024-12-04,2024-12-16,Paid,0,Bank Transfer,Los Angeles
+PAY_000252,USER_0082,Emily Wilson,Internet,461.98,2025-02-03,2025-03-05,Overdue,35.1,Bank Transfer,Los Angeles
+PAY_000253,USER_0074,Jennifer Martinez,Insurance,435.76,2025-06-22,2025-07-21,Paid,31.95,Debit Card,Phoenix
+PAY_000254,USER_0063,Jennifer Smith,Credit Card,245.42,2024-07-08,2024-07-13,Paid,40.36,Cash,San Jose
+PAY_000255,USER_0081,Sarah Rodriguez,Phone,85.51,2024-05-31,2024-06-19,Overdue,0,Debit Card,Dallas
+PAY_000256,USER_0090,David Johnson,Internet,238.07,2025-08-01,2025-08-26,Paid,14.66,Debit Card,San Diego
+PAY_000257,USER_0055,John Johnson,Internet,121.43,2024-04-26,2024-05-26,Paid,27.58,Debit Card,San Antonio
+PAY_000258,USER_0081,Sarah Rodriguez,Electricity,416.39,2024-10-10,2024-11-02,Overdue,41.7,Cash,Dallas
+PAY_000259,USER_0008,James Wilson,Credit Card,500.0,2025-10-13,2025-11-09,Overdue,6.56,Cash,San Jose
+PAY_000260,USER_0038,Maria Williams,Internet,257.43,2024-09-17,2024-10-15,Paid,37.86,Digital Wallet,Los Angeles
+PAY_000261,USER_0028,Michael Hernandez,Rent,73.54,2024-01-03,2024-02-01,Paid,32.18,Cash,Philadelphia
+PAY_000262,USER_0064,Emily Wilson,Phone,111.82,2024-06-08,2024-06-27,Overdue,28.87,Debit Card,Philadelphia
+PAY_000263,USER_0093,Michael Garcia,Insurance,44.21,2024-06-09,2024-06-16,Overdue,0,Bank Transfer,Chicago
+PAY_000264,USER_0086,Jennifer Davis,Water,77.33,2024-02-21,2024-03-22,Overdue,37.7,Credit Card,Austin
+PAY_000265,USER_0088,Michael Miller,Credit Card,423.41,2025-03-02,2025-03-22,Overdue,47.66,Bank Transfer,Jacksonville
+PAY_000266,USER_0045,David Hernandez,Credit Card,173.68,2024-06-29,2024-07-23,Overdue,32.95,Digital Wallet,Jacksonville
+PAY_000267,USER_0057,James Brown,Rent,320.54,2025-06-08,2025-07-02,Paid,0,Credit Card,New York
+PAY_000268,USER_0085,David Hernandez,Insurance,313.5,2024-06-15,2024-07-10,Paid,8.63,Cash,Chicago
+PAY_000269,USER_0074,Jennifer Martinez,Phone,41.23,2024-01-12,2024-02-10,Overdue,18.86,Digital Wallet,Phoenix
+PAY_000270,USER_0026,James Hernandez,Phone,468.96,2024-08-29,2024-09-11,Paid,0,Debit Card,San Jose
+PAY_000271,USER_0007,Daniel Rodriguez,Internet,385.74,2024-06-26,2024-07-06,Overdue,38.28,Digital Wallet,San Jose
+PAY_000272,USER_0088,Michael Miller,Internet,115.93,2025-03-30,2025-04-14,Paid,0,Credit Card,Jacksonville
+PAY_000273,USER_0078,John Johnson,Electricity,37.33,2025-04-01,2025-04-14,Paid,0,Debit Card,New York
+PAY_000274,USER_0019,James Brown,Rent,398.91,2025-06-13,2025-06-29,Overdue,0,Cash,Philadelphia
+PAY_000275,USER_0005,James Smith,Subscription,210.96,2025-08-19,2025-09-17,Paid,27.57,Debit Card,Austin
+PAY_000276,USER_0084,Jennifer Smith,Subscription,231.36,2025-07-22,2025-08-16,Overdue,20.73,Bank Transfer,Philadelphia
+PAY_000277,USER_0038,Maria Williams,Subscription,433.67,2025-06-25,2025-06-30,Overdue,20.83,Debit Card,Los Angeles
+PAY_000278,USER_0063,Jennifer Smith,Insurance,102.93,2024-12-27,2025-01-04,Paid,0,Cash,San Jose
+PAY_000279,USER_0033,William Johnson,Water,393.69,2025-01-26,2025-02-03,Overdue,25.34,Bank Transfer,Phoenix
+PAY_000280,USER_0039,John Lopez,Internet,322.85,2024-03-12,2024-04-11,Overdue,19.66,Digital Wallet,Houston
+PAY_000281,USER_0052,John Wilson,Phone,269.45,2024-06-29,2024-07-16,Paid,36.12,Debit Card,Dallas
+PAY_000282,USER_0013,Robert Lopez,Internet,483.28,2024-05-21,2024-06-16,Overdue,48.22,Credit Card,New York
+PAY_000283,USER_0049,Sarah Smith,Internet,372.38,2024-01-03,2024-01-20,Paid,45.76,Cash,San Jose
+PAY_000284,USER_0044,Daniel Martinez,Rent,137.26,2024-09-12,2024-10-09,Overdue,0,Debit Card,Houston
+PAY_000285,USER_0047,Michael Davis,Credit Card,474.76,2024-04-21,2024-05-07,Overdue,17.09,Cash,Austin
+PAY_000286,USER_0072,Jane Miller,Subscription,51.58,2025-10-05,2025-10-21,Paid,48.53,Digital Wallet,Jacksonville
+PAY_000287,USER_0047,Michael Davis,Electricity,392.42,2024-11-16,2024-11-20,Paid,34.49,Credit Card,Austin
+PAY_000288,USER_0070,Emily Hernandez,Internet,125.65,2025-02-15,2025-03-16,Overdue,10.0,Digital Wallet,Dallas
+PAY_000289,USER_0038,Maria Williams,Phone,191.78,2025-05-12,2025-05-31,Paid,21.59,Bank Transfer,Los Angeles
+PAY_000290,USER_0042,Jennifer Davis,Internet,73.43,2025-10-09,2025-10-15,Overdue,48.55,Bank Transfer,Dallas
+PAY_000291,USER_0067,Robert Hernandez,Subscription,355.59,2025-06-29,2025-07-28,Overdue,40.59,Debit Card,San Antonio
+PAY_000292,USER_0005,James Smith,Rent,137.69,2025-05-07,2025-05-12,Overdue,21.68,Bank Transfer,Austin
+PAY_000293,USER_0019,James Brown,Electricity,246.81,2024-10-06,2024-10-23,Overdue,8.61,Digital Wallet,Philadelphia
+PAY_000294,USER_0076,Sarah Martinez,Insurance,104.23,2024-04-27,2024-05-13,Overdue,25.59,Cash,San Antonio
+PAY_000295,USER_0073,Sarah Johnson,Phone,79.43,2024-04-28,2024-05-07,Paid,30.11,Credit Card,Phoenix
+PAY_000296,USER_0048,Sarah Wilson,Rent,17.54,2025-03-23,2025-04-10,Paid,46.09,Credit Card,San Antonio
+PAY_000297,USER_0068,James Brown,Phone,417.74,2024-04-04,2024-04-27,Paid,6.28,Debit Card,Houston
+PAY_000298,USER_0059,Emily Davis,Internet,253.58,2024-10-30,2024-11-22,Paid,14.15,Bank Transfer,New York
+PAY_000299,USER_0080,Sarah Jones,Credit Card,424.13,2025-08-04,2025-08-25,Overdue,0,Bank Transfer,Houston
+PAY_000300,USER_0023,Lisa Lopez,Credit Card,157.08,2024-03-13,2024-03-27,Overdue,44.08,Bank Transfer,Jacksonville
+PAY_000301,USER_0026,James Hernandez,Credit Card,78.89,2025-01-19,2025-02-16,Overdue,26.24,Digital Wallet,San Jose
+PAY_000302,USER_0083,Linda Davis,Credit Card,133.26,2025-03-02,2025-03-07,Overdue,35.39,Digital Wallet,San Antonio
+PAY_000303,USER_0028,Michael Hernandez,Credit Card,484.34,2024-04-15,2024-05-03,Overdue,28.32,Debit Card,Philadelphia
+PAY_000304,USER_0090,David Johnson,Phone,352.61,2024-03-16,2024-04-06,Paid,0,Credit Card,San Diego
+PAY_000305,USER_0069,Sarah Martinez,Water,342.07,2025-05-13,2025-05-21,Paid,5.66,Cash,San Jose
+PAY_000306,USER_0056,Lisa Miller,Insurance,329.38,2024-09-01,2024-09-09,Overdue,0,Digital Wallet,Philadelphia
+PAY_000307,USER_0078,John Johnson,Water,187.29,2024-07-27,2024-08-04,Paid,32.94,Cash,New York
+PAY_000308,USER_0030,Robert Miller,Insurance,42.3,2024-07-12,2024-07-13,Paid,30.09,Cash,Chicago
+PAY_000309,USER_0049,Sarah Smith,Insurance,270.84,2025-01-11,2025-01-17,Overdue,47.67,Bank Transfer,San Jose
+PAY_000310,USER_0021,Linda Jones,Phone,267.84,2025-07-19,2025-08-13,Overdue,42.46,Cash,San Jose
+PAY_000311,USER_0033,William Johnson,Subscription,459.64,2025-10-22,2025-10-29,Paid,46.71,Digital Wallet,Phoenix
+PAY_000312,USER_0078,John Johnson,Insurance,327.01,2024-11-22,2024-12-17,Overdue,16.47,Credit Card,New York
+PAY_000313,USER_0070,Emily Hernandez,Water,284.1,2024-01-05,2024-01-30,Paid,43.83,Bank Transfer,Dallas
+PAY_000314,USER_0072,Jane Miller,Credit Card,192.14,2025-04-14,2025-04-20,Paid,10.05,Debit Card,Jacksonville
+PAY_000315,USER_0013,Robert Lopez,Water,348.04,2024-12-31,2025-01-26,Overdue,0,Debit Card,New York
+PAY_000316,USER_0060,Maria Martinez,Insurance,370.35,2024-07-22,2024-07-28,Overdue,49.32,Debit Card,Chicago
+PAY_000317,USER_0049,Sarah Smith,Credit Card,486.33,2025-06-13,2025-06-15,Overdue,43.49,Digital Wallet,San Jose
+PAY_000318,USER_0007,Daniel Rodriguez,Subscription,24.21,2025-10-11,2025-10-12,Overdue,0,Digital Wallet,San Jose
+PAY_000319,USER_0096,James Johnson,Internet,298.94,2025-01-28,2025-02-26,Overdue,0,Debit Card,New York
+PAY_000320,USER_0011,Daniel Hernandez,Phone,184.09,2025-10-21,2025-11-06,Overdue,0,Digital Wallet,Jacksonville
+PAY_000321,USER_0010,Daniel Wilson,Subscription,173.03,2024-09-10,2024-09-16,Overdue,0,Credit Card,San Diego
+PAY_000322,USER_0089,Robert Garcia,Electricity,233.22,2025-10-31,2025-11-04,Paid,47.09,Cash,Chicago
+PAY_000323,USER_0034,James Wilson,Phone,92.35,2025-06-20,2025-07-18,Paid,15.52,Bank Transfer,Los Angeles
+PAY_000324,USER_0096,James Johnson,Credit Card,22.7,2024-12-15,2025-01-11,Paid,0,Bank Transfer,New York
+PAY_000325,USER_0035,Linda Hernandez,Rent,203.88,2024-10-11,2024-11-08,Paid,24.23,Debit Card,Dallas
+PAY_000326,USER_0098,Emily Jones,Internet,441.36,2024-09-13,2024-10-02,Paid,19.38,Debit Card,Philadelphia
+PAY_000327,USER_0085,David Hernandez,Electricity,342.93,2025-04-15,2025-04-27,Overdue,0,Credit Card,Chicago
+PAY_000328,USER_0082,Emily Wilson,Electricity,365.65,2024-05-21,2024-05-24,Paid,0,Bank Transfer,Los Angeles
+PAY_000329,USER_0010,Daniel Wilson,Phone,45.36,2025-06-03,2025-06-26,Paid,17.48,Cash,San Diego
+PAY_000330,USER_0095,Linda Miller,Rent,444.17,2025-08-10,2025-08-31,Overdue,0,Cash,Jacksonville
+PAY_000331,USER_0077,Daniel Jones,Water,128.63,2024-10-13,2024-10-29,Paid,14.0,Debit Card,San Jose
+PAY_000332,USER_0086,Jennifer Davis,Rent,304.72,2025-09-24,2025-10-03,Paid,0,Cash,Austin
+PAY_000333,USER_0095,Linda Miller,Rent,171.26,2024-08-10,2024-09-03,Overdue,43.73,Credit Card,Jacksonville
+PAY_000334,USER_0045,David Hernandez,Phone,15.67,2024-10-15,2024-10-31,Overdue,12.98,Debit Card,Jacksonville
+PAY_000335,USER_0054,Sarah Wilson,Electricity,392.04,2025-07-14,2025-07-21,Paid,36.79,Bank Transfer,Los Angeles
+PAY_000336,USER_0057,James Brown,Insurance,151.78,2024-08-08,2024-08-13,Paid,0,Digital Wallet,New York
+PAY_000337,USER_0067,Robert Hernandez,Insurance,62.48,2025-07-24,2025-08-01,Overdue,47.73,Cash,San Antonio
+PAY_000338,USER_0065,Linda Lopez,Insurance,448.06,2024-06-03,2024-06-29,Overdue,5.93,Credit Card,Dallas
+PAY_000339,USER_0057,James Brown,Rent,240.79,2024-11-24,2024-12-10,Overdue,36.81,Cash,New York
+PAY_000340,USER_0024,Michael Johnson,Internet,110.0,2025-07-24,2025-08-10,Paid,34.9,Bank Transfer,Los Angeles
+PAY_000341,USER_0084,Jennifer Smith,Internet,360.18,2024-07-25,2024-08-05,Paid,31.05,Bank Transfer,Philadelphia
+PAY_000342,USER_0023,Lisa Lopez,Internet,335.74,2024-04-12,2024-05-06,Overdue,0,Debit Card,Jacksonville
+PAY_000343,USER_0053,Sarah Lopez,Water,77.7,2025-06-04,2025-06-05,Overdue,0,Bank Transfer,San Diego
+PAY_000344,USER_0073,Sarah Johnson,Subscription,364.05,2025-01-14,2025-02-07,Overdue,32.02,Debit Card,Phoenix
+PAY_000345,USER_0048,Sarah Wilson,Electricity,287.71,2025-06-18,2025-06-19,Paid,42.75,Bank Transfer,San Antonio
+PAY_000346,USER_0022,Lisa Hernandez,Subscription,223.35,2025-09-14,2025-09-23,Paid,10.2,Cash,Austin
+PAY_000347,USER_0003,James Davis,Insurance,242.26,2024-11-08,2024-11-18,Overdue,38.26,Bank Transfer,Houston
+PAY_000348,USER_0038,Maria Williams,Subscription,153.29,2025-07-15,2025-07-25,Paid,0,Credit Card,Los Angeles
+PAY_000349,USER_0035,Linda Hernandez,Rent,124.06,2024-09-21,2024-09-27,Overdue,5.75,Digital Wallet,Dallas
+PAY_000350,USER_0079,Sarah Martinez,Rent,44.1,2024-09-25,2024-09-27,Overdue,12.38,Credit Card,Houston
+PAY_000351,USER_0012,Lisa Williams,Water,60.58,2024-01-12,2024-01-21,Paid,26.26,Cash,Jacksonville
+PAY_000352,USER_0043,William Miller,Subscription,250.27,2025-02-19,2025-03-04,Paid,42.81,Digital Wallet,Chicago
+PAY_000353,USER_0100,Jane Smith,Credit Card,469.43,2025-01-10,2025-01-24,Overdue,29.31,Cash,Dallas
+PAY_000354,USER_0034,James Wilson,Rent,372.17,2025-02-15,2025-03-05,Overdue,5.34,Bank Transfer,Los Angeles
+PAY_000355,USER_0010,Daniel Wilson,Subscription,84.71,2024-04-14,2024-04-20,Paid,40.1,Credit Card,San Diego
+PAY_000356,USER_0068,James Brown,Water,82.06,2025-05-28,2025-06-13,Overdue,49.88,Cash,Houston
+PAY_000357,USER_0063,Jennifer Smith,Rent,36.89,2025-08-31,2025-09-29,Overdue,0,Bank Transfer,San Jose
+PAY_000358,USER_0065,Linda Lopez,Rent,171.94,2024-07-25,2024-08-22,Paid,0,Cash,Dallas
+PAY_000359,USER_0052,John Wilson,Subscription,406.66,2025-07-11,2025-08-04,Paid,11.09,Digital Wallet,Dallas
+PAY_000360,USER_0061,Sarah Jones,Credit Card,215.56,2024-07-12,2024-08-06,Paid,0,Debit Card,Jacksonville
+PAY_000361,USER_0094,James Davis,Subscription,235.22,2025-10-24,2025-11-07,Paid,30.63,Bank Transfer,Philadelphia
+PAY_000362,USER_0008,James Wilson,Electricity,264.77,2024-07-14,2024-08-06,Overdue,0,Credit Card,San Jose
+PAY_000363,USER_0076,Sarah Martinez,Phone,420.02,2024-03-19,2024-03-31,Paid,21.78,Cash,San Antonio
+PAY_000364,USER_0036,Emily Davis,Rent,248.11,2025-03-08,2025-03-29,Paid,0,Cash,Phoenix
+PAY_000365,USER_0060,Maria Martinez,Insurance,18.75,2025-07-29,2025-08-02,Paid,37.43,Cash,Chicago
+PAY_000366,USER_0091,Jennifer Garcia,Internet,370.09,2024-02-19,2024-03-01,Overdue,6.81,Cash,Philadelphia
+PAY_000367,USER_0090,David Johnson,Rent,121.52,2025-08-05,2025-08-20,Overdue,48.06,Cash,San Diego
+PAY_000368,USER_0007,Daniel Rodriguez,Credit Card,201.89,2024-05-28,2024-06-10,Overdue,19.06,Cash,San Jose
+PAY_000369,USER_0082,Emily Wilson,Credit Card,22.86,2024-09-07,2024-09-14,Paid,0,Cash,Los Angeles
+PAY_000370,USER_0074,Jennifer Martinez,Electricity,84.1,2025-01-19,2025-02-05,Paid,47.24,Credit Card,Phoenix
+PAY_000371,USER_0032,Daniel Martinez,Internet,454.92,2023-12-22,2024-01-21,Paid,0,Bank Transfer,Phoenix
+PAY_000372,USER_0093,Michael Garcia,Rent,144.75,2024-06-13,2024-07-12,Overdue,20.14,Digital Wallet,Chicago
+PAY_000373,USER_0035,Linda Hernandez,Internet,360.46,2024-07-18,2024-08-05,Paid,0,Bank Transfer,Dallas
+PAY_000374,USER_0014,William Smith,Internet,316.33,2025-03-29,2025-04-08,Paid,37.41,Bank Transfer,San Antonio
+PAY_000375,USER_0077,Daniel Jones,Credit Card,362.01,2024-02-24,2024-03-16,Overdue,32.6,Bank Transfer,San Jose
+PAY_000376,USER_0037,David Martinez,Internet,337.89,2024-07-17,2024-08-16,Paid,6.69,Cash,Austin
+PAY_000377,USER_0090,David Johnson,Credit Card,477.06,2024-10-10,2024-11-03,Paid,10.9,Bank Transfer,San Diego
+PAY_000378,USER_0031,Maria Johnson,Rent,22.48,2025-08-28,2025-09-09,Overdue,14.31,Digital Wallet,Houston
+PAY_000379,USER_0069,Sarah Martinez,Subscription,15.84,2025-03-12,2025-03-17,Overdue,9.86,Credit Card,San Jose
+PAY_000380,USER_0014,William Smith,Insurance,341.78,2024-08-14,2024-09-12,Overdue,0,Bank Transfer,San Antonio
+PAY_000381,USER_0025,Michael Jones,Phone,226.89,2024-06-30,2024-07-18,Paid,0,Digital Wallet,Dallas
+PAY_000382,USER_0031,Maria Johnson,Subscription,175.47,2024-07-25,2024-08-01,Paid,37.69,Cash,Houston
+PAY_000383,USER_0100,Jane Smith,Insurance,247.33,2025-02-23,2025-03-14,Paid,49.93,Digital Wallet,Dallas
+PAY_000384,USER_0078,John Johnson,Water,164.98,2025-07-13,2025-08-03,Paid,35.04,Credit Card,New York
+PAY_000385,USER_0049,Sarah Smith,Electricity,109.77,2025-07-26,2025-08-18,Paid,0,Bank Transfer,San Jose
+PAY_000386,USER_0037,David Martinez,Electricity,355.5,2023-12-30,2024-01-08,Paid,0,Cash,Austin
+PAY_000387,USER_0054,Sarah Wilson,Electricity,340.97,2024-01-28,2024-02-19,Paid,8.28,Digital Wallet,Los Angeles
+PAY_000388,USER_0011,Daniel Hernandez,Water,24.63,2024-06-02,2024-06-15,Overdue,0,Debit Card,Jacksonville
+PAY_000389,USER_0035,Linda Hernandez,Credit Card,57.05,2025-03-28,2025-04-12,Paid,27.67,Debit Card,Dallas
+PAY_000390,USER_0025,Michael Jones,Internet,110.04,2025-08-03,2025-08-30,Overdue,0,Credit Card,Dallas
+PAY_000391,USER_0094,James Davis,Subscription,256.61,2025-06-28,2025-07-25,Overdue,31.35,Credit Card,Philadelphia
+PAY_000392,USER_0069,Sarah Martinez,Credit Card,178.78,2024-09-07,2024-09-26,Overdue,0,Cash,San Jose
+PAY_000393,USER_0047,Michael Davis,Electricity,461.52,2024-09-12,2024-10-06,Paid,40.35,Digital Wallet,Austin
+PAY_000394,USER_0038,Maria Williams,Phone,269.98,2025-07-26,2025-08-17,Paid,22.35,Cash,Los Angeles
+PAY_000395,USER_0065,Linda Lopez,Credit Card,427.79,2024-10-08,2024-10-10,Overdue,14.37,Debit Card,Dallas
+PAY_000396,USER_0088,Michael Miller,Electricity,179.36,2024-12-15,2025-01-02,Paid,10.8,Debit Card,Jacksonville
+PAY_000397,USER_0099,James Miller,Insurance,26.46,2025-03-24,2025-04-13,Paid,39.28,Bank Transfer,San Antonio
+PAY_000398,USER_0057,James Brown,Electricity,142.72,2025-01-15,2025-02-11,Paid,12.01,Debit Card,New York
+PAY_000399,USER_0048,Sarah Wilson,Rent,253.1,2025-09-09,2025-09-19,Overdue,26.94,Credit Card,San Antonio
+PAY_000400,USER_0078,John Johnson,Credit Card,241.56,2025-05-01,2025-05-18,Paid,11.31,Cash,New York
+PAY_000401,USER_0016,Lisa Martinez,Insurance,421.76,2025-04-06,2025-04-22,Paid,14.67,Debit Card,San Diego
+PAY_000402,USER_0044,Daniel Martinez,Subscription,83.2,2025-01-15,2025-01-26,Paid,44.93,Digital Wallet,Houston
+PAY_000403,USER_0075,Jane Hernandez,Insurance,279.58,2024-11-27,2024-12-24,Paid,0,Cash,San Antonio
+PAY_000404,USER_0099,James Miller,Rent,217.21,2024-03-05,2024-04-02,Paid,24.44,Credit Card,San Antonio
+PAY_000405,USER_0092,John Jones,Subscription,151.78,2024-05-15,2024-06-02,Overdue,26.03,Digital Wallet,Los Angeles
+PAY_000406,USER_0091,Jennifer Garcia,Electricity,94.68,2024-10-29,2024-11-04,Paid,0,Credit Card,Philadelphia
+PAY_000407,USER_0100,Jane Smith,Water,144.53,2025-01-11,2025-02-08,Overdue,0,Cash,Dallas
+PAY_000408,USER_0012,Lisa Williams,Rent,355.17,2024-05-13,2024-06-01,Paid,28.06,Bank Transfer,Jacksonville
+PAY_000409,USER_0043,William Miller,Credit Card,204.53,2025-07-01,2025-07-29,Overdue,0,Credit Card,Chicago
+PAY_000410,USER_0062,Robert Davis,Insurance,439.07,2025-09-25,2025-10-01,Paid,32.63,Debit Card,San Jose
+PAY_000411,USER_0094,James Davis,Internet,19.39,2024-02-23,2024-03-03,Overdue,0,Cash,Philadelphia
+PAY_000412,USER_0096,James Johnson,Insurance,275.3,2024-06-13,2024-06-14,Paid,0,Digital Wallet,New York
+PAY_000413,USER_0083,Linda Davis,Water,240.3,2024-06-29,2024-07-18,Paid,5.26,Bank Transfer,San Antonio
+PAY_000414,USER_0025,Michael Jones,Rent,21.84,2024-11-28,2024-12-13,Paid,34.53,Bank Transfer,Dallas
+PAY_000415,USER_0060,Maria Martinez,Water,472.93,2025-03-30,2025-04-11,Paid,0,Digital Wallet,Chicago
+PAY_000416,USER_0037,David Martinez,Credit Card,235.92,2024-05-05,2024-05-16,Paid,0,Credit Card,Austin
+PAY_000417,USER_0088,Michael Miller,Subscription,409.06,2024-10-19,2024-11-17,Paid,0,Cash,Jacksonville
+PAY_000418,USER_0039,John Lopez,Internet,210.55,2025-05-09,2025-05-11,Overdue,0,Bank Transfer,Houston
+PAY_000419,USER_0099,James Miller,Phone,232.96,2025-07-27,2025-07-29,Overdue,30.76,Debit Card,San Antonio
+PAY_000420,USER_0061,Sarah Jones,Credit Card,348.42,2025-05-22,2025-06-18,Paid,0,Debit Card,Jacksonville
+PAY_000421,USER_0078,John Johnson,Phone,222.63,2025-01-07,2025-01-18,Overdue,0,Cash,New York
+PAY_000422,USER_0011,Daniel Hernandez,Phone,88.44,2024-07-25,2024-08-12,Paid,0,Credit Card,Jacksonville
+PAY_000423,USER_0064,Emily Wilson,Water,473.46,2024-07-22,2024-08-19,Paid,6.36,Credit Card,Philadelphia
+PAY_000424,USER_0014,William Smith,Water,365.63,2024-09-19,2024-10-09,Paid,34.13,Credit Card,San Antonio
+PAY_000425,USER_0014,William Smith,Phone,279.01,2025-08-27,2025-09-21,Paid,37.67,Cash,San Antonio
+PAY_000426,USER_0002,Robert Rodriguez,Phone,375.9,2023-12-18,2024-01-13,Overdue,22.86,Credit Card,Houston
+PAY_000427,USER_0013,Robert Lopez,Electricity,432.14,2025-06-06,2025-06-16,Paid,0,Debit Card,New York
+PAY_000428,USER_0048,Sarah Wilson,Water,331.57,2025-01-05,2025-01-08,Paid,24.21,Cash,San Antonio
+PAY_000429,USER_0090,David Johnson,Credit Card,455.44,2025-07-01,2025-07-06,Overdue,34.99,Digital Wallet,San Diego
+PAY_000430,USER_0022,Lisa Hernandez,Insurance,291.2,2025-03-07,2025-03-12,Overdue,0,Bank Transfer,Austin
+PAY_000431,USER_0078,John Johnson,Water,121.82,2024-07-16,2024-07-25,Overdue,19.16,Bank Transfer,New York
+PAY_000432,USER_0064,Emily Wilson,Subscription,408.47,2025-06-28,2025-07-27,Paid,18.06,Digital Wallet,Philadelphia
+PAY_000433,USER_0054,Sarah Wilson,Insurance,497.08,2025-02-02,2025-03-03,Paid,38.03,Credit Card,Los Angeles
+PAY_000434,USER_0100,Jane Smith,Rent,87.31,2024-09-15,2024-10-11,Overdue,21.63,Bank Transfer,Dallas
+PAY_000435,USER_0094,James Davis,Water,228.99,2024-05-08,2024-05-11,Paid,0,Credit Card,Philadelphia
+PAY_000436,USER_0089,Robert Garcia,Phone,187.03,2024-02-03,2024-02-04,Paid,0,Credit Card,Chicago
+PAY_000437,USER_0096,James Johnson,Insurance,320.23,2025-07-22,2025-08-04,Overdue,11.7,Bank Transfer,New York
+PAY_000438,USER_0030,Robert Miller,Internet,208.27,2024-06-08,2024-06-21,Paid,32.95,Bank Transfer,Chicago
+PAY_000439,USER_0092,John Jones,Water,68.61,2024-07-29,2024-08-18,Overdue,49.79,Digital Wallet,Los Angeles
+PAY_000440,USER_0086,Jennifer Davis,Rent,457.12,2025-10-10,2025-11-06,Paid,10.21,Bank Transfer,Austin
+PAY_000441,USER_0084,Jennifer Smith,Water,173.07,2023-12-16,2024-01-08,Overdue,0,Digital Wallet,Philadelphia
+PAY_000442,USER_0031,Maria Johnson,Electricity,146.04,2024-11-09,2024-11-18,Overdue,10.02,Debit Card,Houston
+PAY_000443,USER_0079,Sarah Martinez,Electricity,452.28,2025-06-20,2025-07-15,Paid,35.73,Credit Card,Houston
+PAY_000444,USER_0081,Sarah Rodriguez,Electricity,295.88,2024-07-30,2024-08-11,Paid,0,Bank Transfer,Dallas
+PAY_000445,USER_0035,Linda Hernandez,Phone,287.6,2024-07-28,2024-08-08,Paid,0,Cash,Dallas
+PAY_000446,USER_0037,David Martinez,Insurance,313.62,2024-04-26,2024-05-25,Paid,0,Debit Card,Austin
+PAY_000447,USER_0008,James Wilson,Internet,460.08,2024-10-22,2024-11-13,Paid,0,Bank Transfer,San Jose
+PAY_000448,USER_0078,John Johnson,Phone,261.69,2024-01-24,2024-02-19,Paid,6.28,Credit Card,New York
+PAY_000449,USER_0081,Sarah Rodriguez,Water,392.06,2024-12-04,2024-12-14,Paid,37.99,Bank Transfer,Dallas
+PAY_000450,USER_0065,Linda Lopez,Phone,207.58,2025-02-09,2025-02-27,Overdue,48.35,Cash,Dallas
+PAY_000451,USER_0069,Sarah Martinez,Phone,435.49,2025-06-25,2025-06-28,Paid,24.44,Bank Transfer,San Jose
+PAY_000452,USER_0032,Daniel Martinez,Water,212.13,2024-04-01,2024-04-29,Overdue,19.21,Digital Wallet,Phoenix
+PAY_000453,USER_0011,Daniel Hernandez,Internet,391.01,2024-10-09,2024-10-27,Paid,43.55,Credit Card,Jacksonville
+PAY_000454,USER_0069,Sarah Martinez,Subscription,450.42,2025-03-21,2025-03-29,Overdue,28.34,Bank Transfer,San Jose
+PAY_000455,USER_0079,Sarah Martinez,Credit Card,69.56,2024-02-07,2024-02-25,Overdue,6.43,Credit Card,Houston
+PAY_000456,USER_0049,Sarah Smith,Phone,480.97,2024-03-01,2024-03-18,Paid,0,Credit Card,San Jose
+PAY_000457,USER_0086,Jennifer Davis,Subscription,231.18,2024-09-29,2024-10-04,Overdue,0,Cash,Austin
+PAY_000458,USER_0008,James Wilson,Insurance,392.38,2024-05-24,2024-06-18,Overdue,14.68,Digital Wallet,San Jose
+PAY_000459,USER_0026,James Hernandez,Credit Card,244.91,2025-09-10,2025-09-30,Paid,35.17,Debit Card,San Jose
+PAY_000460,USER_0066,Linda Garcia,Internet,351.37,2025-03-28,2025-04-06,Paid,0,Debit Card,Dallas
+PAY_000461,USER_0030,Robert Miller,Electricity,402.33,2025-09-20,2025-10-11,Paid,44.01,Debit Card,Chicago
+PAY_000462,USER_0067,Robert Hernandez,Electricity,275.86,2024-09-07,2024-09-26,Overdue,0,Credit Card,San Antonio
+PAY_000463,USER_0076,Sarah Martinez,Insurance,445.61,2025-04-22,2025-04-25,Paid,34.17,Credit Card,San Antonio
+PAY_000464,USER_0007,Daniel Rodriguez,Credit Card,310.51,2024-08-05,2024-08-07,Overdue,18.51,Digital Wallet,San Jose
+PAY_000465,USER_0099,James Miller,Electricity,119.97,2024-09-14,2024-10-07,Overdue,0,Cash,San Antonio
+PAY_000466,USER_0044,Daniel Martinez,Credit Card,191.66,2025-06-30,2025-07-07,Paid,28.83,Bank Transfer,Houston
+PAY_000467,USER_0095,Linda Miller,Insurance,135.78,2024-02-04,2024-03-01,Overdue,35.99,Credit Card,Jacksonville
+PAY_000468,USER_0054,Sarah Wilson,Subscription,268.87,2024-03-10,2024-03-19,Overdue,26.84,Digital Wallet,Los Angeles
+PAY_000469,USER_0064,Emily Wilson,Rent,225.83,2025-09-16,2025-10-04,Paid,0,Credit Card,Philadelphia
+PAY_000470,USER_0076,Sarah Martinez,Rent,469.25,2023-12-30,2024-01-03,Overdue,0,Digital Wallet,San Antonio
+PAY_000471,USER_0097,Linda Brown,Rent,10.1,2025-08-01,2025-08-20,Overdue,32.82,Bank Transfer,Dallas
+PAY_000472,USER_0077,Daniel Jones,Electricity,321.64,2025-03-17,2025-04-13,Paid,20.39,Cash,San Jose
+PAY_000473,USER_0053,Sarah Lopez,Water,278.4,2025-03-12,2025-03-23,Overdue,0,Cash,San Diego
+PAY_000474,USER_0039,John Lopez,Rent,463.29,2024-06-29,2024-07-28,Paid,8.8,Digital Wallet,Houston
+PAY_000475,USER_0100,Jane Smith,Subscription,373.28,2025-01-15,2025-01-16,Paid,47.33,Debit Card,Dallas
+PAY_000476,USER_0038,Maria Williams,Rent,468.86,2025-02-08,2025-02-11,Paid,0,Cash,Los Angeles
+PAY_000477,USER_0098,Emily Jones,Internet,358.86,2025-05-08,2025-06-06,Paid,44.99,Bank Transfer,Philadelphia
+PAY_000478,USER_0065,Linda Lopez,Internet,494.41,2024-02-06,2024-02-27,Paid,0,Bank Transfer,Dallas
+PAY_000479,USER_0065,Linda Lopez,Credit Card,497.7,2024-12-14,2024-12-16,Paid,0,Debit Card,Dallas
+PAY_000480,USER_0025,Michael Jones,Electricity,341.69,2025-05-18,2025-05-30,Overdue,0,Digital Wallet,Dallas
+PAY_000481,USER_0048,Sarah Wilson,Rent,368.57,2024-11-09,2024-11-22,Overdue,20.98,Debit Card,San Antonio
+PAY_000482,USER_0065,Linda Lopez,Rent,463.08,2024-03-10,2024-03-11,Overdue,10.96,Credit Card,Dallas
+PAY_000483,USER_0056,Lisa Miller,Rent,395.9,2025-10-17,2025-10-27,Paid,0,Credit Card,Philadelphia
+PAY_000484,USER_0067,Robert Hernandez,Rent,439.19,2025-04-12,2025-04-26,Paid,7.37,Bank Transfer,San Antonio
+PAY_000485,USER_0085,David Hernandez,Insurance,35.16,2024-10-04,2024-10-28,Overdue,43.92,Digital Wallet,Chicago
+PAY_000486,USER_0010,Daniel Wilson,Water,48.32,2025-06-11,2025-07-07,Paid,45.44,Bank Transfer,San Diego
+PAY_000487,USER_0087,Jennifer Williams,Internet,294.61,2024-11-18,2024-12-12,Paid,42.61,Digital Wallet,Los Angeles
+PAY_000488,USER_0019,James Brown,Electricity,293.05,2025-07-29,2025-08-21,Overdue,5.65,Digital Wallet,Philadelphia
+PAY_000489,USER_0010,Daniel Wilson,Insurance,371.88,2024-05-14,2024-05-28,Paid,47.72,Credit Card,San Diego
+PAY_000490,USER_0070,Emily Hernandez,Rent,172.61,2024-07-01,2024-07-11,Paid,0,Bank Transfer,Dallas
+PAY_000491,USER_0100,Jane Smith,Water,359.4,2025-05-13,2025-06-12,Paid,0,Debit Card,Dallas
+PAY_000492,USER_0052,John Wilson,Credit Card,482.13,2025-05-31,2025-06-02,Overdue,48.01,Cash,Dallas
+PAY_000493,USER_0062,Robert Davis,Rent,421.5,2024-09-03,2024-09-25,Paid,0,Debit Card,San Jose
+PAY_000494,USER_0059,Emily Davis,Internet,318.79,2024-04-02,2024-04-22,Paid,28.69,Digital Wallet,New York
+PAY_000495,USER_0026,James Hernandez,Credit Card,359.52,2024-11-16,2024-11-19,Paid,0,Credit Card,San Jose
+PAY_000496,USER_0032,Daniel Martinez,Electricity,28.28,2024-10-13,2024-11-12,Paid,24.66,Credit Card,Phoenix
+PAY_000497,USER_0033,William Johnson,Water,86.0,2025-03-18,2025-03-28,Overdue,31.76,Bank Transfer,Phoenix
+PAY_000498,USER_0045,David Hernandez,Water,129.89,2024-10-05,2024-10-31,Overdue,31.72,Credit Card,Jacksonville
+PAY_000499,USER_0072,Jane Miller,Insurance,429.05,2024-12-14,2025-01-12,Paid,22.24,Bank Transfer,Jacksonville
+PAY_000500,USER_0059,Emily Davis,Internet,238.65,2024-07-18,2024-08-06,Overdue,0,Bank Transfer,New York
+PAY_000501,USER_0058,Maria Garcia,Rent,403.37,2024-12-07,2025-01-03,Overdue,26.26,Cash,Los Angeles
+PAY_000502,USER_0050,David Hernandez,Rent,408.87,2025-05-26,2025-05-31,Overdue,17.92,Cash,San Diego
+PAY_000503,USER_0029,Michael Johnson,Rent,115.19,2024-08-06,2024-08-25,Paid,13.36,Digital Wallet,San Jose
+PAY_000504,USER_0049,Sarah Smith,Insurance,470.86,2024-10-14,2024-10-20,Overdue,0,Bank Transfer,San Jose
+PAY_000505,USER_0059,Emily Davis,Phone,446.78,2024-11-14,2024-12-02,Overdue,0,Digital Wallet,New York
+PAY_000506,USER_0052,John Wilson,Phone,93.42,2024-10-27,2024-11-25,Overdue,40.64,Debit Card,Dallas
+PAY_000507,USER_0003,James Davis,Internet,120.92,2024-05-08,2024-06-03,Overdue,24.45,Credit Card,Houston
+PAY_000508,USER_0082,Emily Wilson,Insurance,399.95,2025-10-14,2025-10-28,Paid,27.05,Cash,Los Angeles
+PAY_000509,USER_0051,Jennifer Williams,Phone,324.1,2024-12-14,2024-12-25,Paid,19.26,Bank Transfer,Chicago
+PAY_000510,USER_0092,John Jones,Subscription,481.13,2025-08-16,2025-08-29,Paid,6.13,Credit Card,Los Angeles
+PAY_000511,USER_0085,David Hernandez,Phone,234.93,2025-02-10,2025-02-19,Paid,6.47,Credit Card,Chicago
+PAY_000512,USER_0087,Jennifer Williams,Electricity,498.56,2024-04-29,2024-05-16,Paid,36.96,Digital Wallet,Los Angeles
+PAY_000513,USER_0024,Michael Johnson,Internet,167.25,2024-01-16,2024-01-19,Overdue,23.34,Bank Transfer,Los Angeles
+PAY_000514,USER_0027,David Smith,Subscription,212.67,2025-09-24,2025-10-14,Overdue,18.29,Credit Card,Dallas
+PAY_000515,USER_0026,James Hernandez,Internet,244.16,2025-08-13,2025-09-05,Paid,36.1,Debit Card,San Jose
+PAY_000516,USER_0035,Linda Hernandez,Credit Card,270.73,2025-10-21,2025-11-03,Paid,46.89,Credit Card,Dallas
+PAY_000517,USER_0064,Emily Wilson,Phone,238.65,2024-03-14,2024-04-13,Overdue,14.47,Debit Card,Philadelphia
+PAY_000518,USER_0025,Michael Jones,Water,316.19,2024-01-01,2024-01-28,Paid,20.31,Digital Wallet,Dallas
+PAY_000519,USER_0023,Lisa Lopez,Credit Card,233.12,2024-11-14,2024-12-13,Overdue,24.2,Debit Card,Jacksonville
+PAY_000520,USER_0001,Michael Davis,Water,26.35,2024-05-05,2024-05-25,Paid,45.4,Credit Card,Chicago
+PAY_000521,USER_0073,Sarah Johnson,Insurance,225.66,2025-01-28,2025-02-19,Overdue,24.01,Credit Card,Phoenix
+PAY_000522,USER_0010,Daniel Wilson,Insurance,398.05,2024-06-05,2024-06-29,Paid,30.36,Credit Card,San Diego
+PAY_000523,USER_0014,William Smith,Credit Card,499.47,2025-08-17,2025-09-10,Paid,24.02,Digital Wallet,San Antonio
+PAY_000524,USER_0003,James Davis,Credit Card,35.75,2025-01-15,2025-02-02,Paid,40.35,Digital Wallet,Houston
+PAY_000525,USER_0091,Jennifer Garcia,Phone,393.68,2024-02-21,2024-03-19,Overdue,26.68,Bank Transfer,Philadelphia
+PAY_000526,USER_0008,James Wilson,Insurance,277.75,2025-02-25,2025-03-14,Paid,0,Cash,San Jose
+PAY_000527,USER_0087,Jennifer Williams,Internet,353.49,2024-12-14,2024-12-20,Overdue,0,Cash,Los Angeles
+PAY_000528,USER_0048,Sarah Wilson,Phone,336.61,2024-04-14,2024-04-15,Paid,24.33,Digital Wallet,San Antonio
+PAY_000529,USER_0023,Lisa Lopez,Water,352.96,2025-03-20,2025-04-09,Overdue,29.34,Cash,Jacksonville
+PAY_000530,USER_0046,Emily Garcia,Phone,385.32,2024-12-10,2025-01-08,Overdue,24.76,Debit Card,Austin
+PAY_000531,USER_0025,Michael Jones,Subscription,213.02,2024-04-08,2024-04-13,Overdue,33.24,Cash,Dallas
+PAY_000532,USER_0033,William Johnson,Rent,182.36,2024-11-20,2024-11-26,Paid,29.64,Debit Card,Phoenix
+PAY_000533,USER_0009,Maria Williams,Water,374.22,2024-03-18,2024-03-21,Paid,33.81,Credit Card,San Diego
+PAY_000534,USER_0086,Jennifer Davis,Phone,53.16,2025-10-24,2025-11-05,Paid,41.19,Credit Card,Austin
+PAY_000535,USER_0015,Jennifer Jones,Internet,57.63,2025-06-11,2025-06-20,Overdue,30.98,Credit Card,San Diego
+PAY_000536,USER_0062,Robert Davis,Electricity,28.31,2025-06-13,2025-07-13,Paid,0,Digital Wallet,San Jose
+PAY_000537,USER_0007,Daniel Rodriguez,Rent,214.09,2025-05-12,2025-05-31,Overdue,6.62,Bank Transfer,San Jose
+PAY_000538,USER_0095,Linda Miller,Subscription,156.52,2024-11-17,2024-12-10,Paid,35.75,Credit Card,Jacksonville
+PAY_000539,USER_0076,Sarah Martinez,Credit Card,233.55,2025-08-01,2025-08-14,Overdue,0,Cash,San Antonio
+PAY_000540,USER_0049,Sarah Smith,Insurance,67.07,2024-01-14,2024-01-27,Overdue,13.59,Bank Transfer,San Jose
+PAY_000541,USER_0066,Linda Garcia,Phone,52.13,2024-11-23,2024-12-09,Overdue,9.65,Bank Transfer,Dallas
+PAY_000542,USER_0022,Lisa Hernandez,Subscription,54.47,2025-05-14,2025-05-30,Paid,39.83,Credit Card,Austin
+PAY_000543,USER_0057,James Brown,Water,153.65,2025-07-10,2025-07-20,Overdue,14.22,Debit Card,New York
+PAY_000544,USER_0052,John Wilson,Rent,466.62,2024-02-22,2024-03-11,Overdue,13.74,Credit Card,Dallas
+PAY_000545,USER_0064,Emily Wilson,Subscription,356.64,2025-09-22,2025-09-28,Overdue,24.71,Digital Wallet,Philadelphia
+PAY_000546,USER_0028,Michael Hernandez,Credit Card,479.4,2024-03-26,2024-04-07,Overdue,16.56,Cash,Philadelphia
+PAY_000547,USER_0002,Robert Rodriguez,Insurance,440.64,2025-09-06,2025-09-19,Overdue,9.15,Cash,Houston
+PAY_000548,USER_0056,Lisa Miller,Electricity,119.8,2025-02-11,2025-03-02,Paid,0,Credit Card,Philadelphia
+PAY_000549,USER_0021,Linda Jones,Water,304.0,2024-12-09,2024-12-30,Paid,34.18,Debit Card,San Jose
+PAY_000550,USER_0070,Emily Hernandez,Phone,266.14,2024-07-14,2024-07-19,Paid,27.5,Digital Wallet,Dallas
+PAY_000551,USER_0027,David Smith,Credit Card,41.97,2024-03-09,2024-03-29,Overdue,33.91,Digital Wallet,Dallas
+PAY_000552,USER_0077,Daniel Jones,Subscription,468.01,2025-02-24,2025-02-27,Overdue,34.66,Debit Card,San Jose
+PAY_000553,USER_0100,Jane Smith,Internet,121.66,2024-05-07,2024-06-03,Overdue,22.04,Cash,Dallas
+PAY_000554,USER_0060,Maria Martinez,Subscription,436.83,2025-02-16,2025-03-06,Overdue,39.5,Credit Card,Chicago
+PAY_000555,USER_0014,William Smith,Phone,25.17,2024-02-23,2024-02-25,Overdue,31.3,Credit Card,San Antonio
+PAY_000556,USER_0068,James Brown,Water,79.85,2024-03-18,2024-03-29,Paid,10.58,Credit Card,Houston
+PAY_000557,USER_0039,John Lopez,Rent,33.71,2025-01-02,2025-01-25,Paid,31.28,Digital Wallet,Houston
+PAY_000558,USER_0076,Sarah Martinez,Phone,275.6,2024-10-08,2024-10-10,Overdue,37.38,Bank Transfer,San Antonio
+PAY_000559,USER_0085,David Hernandez,Water,159.68,2024-03-14,2024-04-05,Paid,13.49,Bank Transfer,Chicago
+PAY_000560,USER_0027,David Smith,Rent,496.89,2025-08-31,2025-09-13,Overdue,27.66,Bank Transfer,Dallas
+PAY_000561,USER_0017,Emily Miller,Phone,224.11,2024-05-09,2024-05-20,Overdue,0,Digital Wallet,Phoenix
+PAY_000562,USER_0007,Daniel Rodriguez,Internet,180.9,2025-01-20,2025-02-02,Overdue,33.96,Credit Card,San Jose
+PAY_000563,USER_0001,Michael Davis,Credit Card,191.75,2024-11-03,2024-11-25,Overdue,0,Digital Wallet,Chicago
+PAY_000564,USER_0016,Lisa Martinez,Water,412.1,2025-07-26,2025-08-03,Paid,17.98,Credit Card,San Diego
+PAY_000565,USER_0076,Sarah Martinez,Internet,436.2,2024-03-19,2024-04-07,Paid,9.94,Debit Card,San Antonio
+PAY_000566,USER_0062,Robert Davis,Electricity,96.44,2025-07-15,2025-08-12,Paid,0,Cash,San Jose
+PAY_000567,USER_0078,John Johnson,Subscription,153.63,2025-07-09,2025-07-23,Overdue,0,Digital Wallet,New York
+PAY_000568,USER_0046,Emily Garcia,Insurance,130.44,2025-06-25,2025-07-18,Overdue,32.99,Bank Transfer,Austin
+PAY_000569,USER_0095,Linda Miller,Subscription,457.61,2024-01-25,2024-02-06,Overdue,45.77,Digital Wallet,Jacksonville
+PAY_000570,USER_0064,Emily Wilson,Subscription,11.85,2025-09-23,2025-10-03,Overdue,12.17,Bank Transfer,Philadelphia
+PAY_000571,USER_0051,Jennifer Williams,Water,445.88,2025-04-20,2025-04-23,Overdue,34.65,Cash,Chicago
+PAY_000572,USER_0038,Maria Williams,Credit Card,97.16,2024-08-27,2024-09-26,Overdue,25.28,Debit Card,Los Angeles
+PAY_000573,USER_0025,Michael Jones,Subscription,267.79,2025-11-05,2025-11-09,Overdue,5.57,Digital Wallet,Dallas
+PAY_000574,USER_0032,Daniel Martinez,Credit Card,356.76,2024-06-28,2024-07-21,Paid,21.2,Cash,Phoenix
+PAY_000575,USER_0014,William Smith,Water,174.65,2025-04-10,2025-04-11,Paid,47.72,Debit Card,San Antonio
+PAY_000576,USER_0052,John Wilson,Water,161.11,2024-08-01,2024-08-12,Paid,46.73,Credit Card,Dallas
+PAY_000577,USER_0045,David Hernandez,Electricity,110.41,2025-05-23,2025-06-10,Paid,48.85,Digital Wallet,Jacksonville
+PAY_000578,USER_0096,James Johnson,Rent,448.87,2024-03-26,2024-04-06,Paid,10.28,Bank Transfer,New York
+PAY_000579,USER_0043,William Miller,Internet,495.93,2024-03-24,2024-04-03,Overdue,36.98,Digital Wallet,Chicago
+PAY_000580,USER_0032,Daniel Martinez,Rent,103.49,2025-06-28,2025-07-16,Overdue,0,Digital Wallet,Phoenix
+PAY_000581,USER_0031,Maria Johnson,Phone,452.3,2025-03-13,2025-03-18,Paid,0,Credit Card,Houston
+PAY_000582,USER_0076,Sarah Martinez,Rent,313.29,2025-09-05,2025-09-10,Overdue,0,Bank Transfer,San Antonio
+PAY_000583,USER_0090,David Johnson,Internet,389.15,2024-01-06,2024-02-04,Overdue,47.08,Digital Wallet,San Diego
+PAY_000584,USER_0037,David Martinez,Phone,323.21,2024-05-17,2024-05-24,Overdue,13.72,Credit Card,Austin
+PAY_000585,USER_0045,David Hernandez,Credit Card,40.06,2024-07-20,2024-07-26,Overdue,24.74,Bank Transfer,Jacksonville
+PAY_000586,USER_0005,James Smith,Subscription,36.33,2024-08-28,2024-09-25,Overdue,17.12,Digital Wallet,Austin
+PAY_000587,USER_0077,Daniel Jones,Phone,173.12,2024-04-09,2024-05-01,Paid,40.95,Credit Card,San Jose
+PAY_000588,USER_0083,Linda Davis,Electricity,456.46,2024-01-24,2024-01-27,Paid,0,Debit Card,San Antonio
+PAY_000589,USER_0013,Robert Lopez,Phone,408.04,2025-09-03,2025-09-30,Overdue,27.85,Cash,New York
+PAY_000590,USER_0077,Daniel Jones,Water,465.53,2024-12-21,2024-12-22,Overdue,26.79,Debit Card,San Jose
+PAY_000591,USER_0027,David Smith,Phone,320.18,2025-09-10,2025-09-27,Overdue,24.9,Digital Wallet,Dallas
+PAY_000592,USER_0011,Daniel Hernandez,Rent,409.25,2024-01-31,2024-02-21,Overdue,0,Bank Transfer,Jacksonville
+PAY_000593,USER_0054,Sarah Wilson,Electricity,412.61,2024-05-11,2024-05-13,Paid,12.27,Credit Card,Los Angeles
+PAY_000594,USER_0034,James Wilson,Electricity,491.57,2024-02-13,2024-02-19,Paid,37.46,Digital Wallet,Los Angeles
+PAY_000595,USER_0044,Daniel Martinez,Phone,158.68,2024-11-01,2024-11-25,Overdue,44.6,Cash,Houston
+PAY_000596,USER_0058,Maria Garcia,Credit Card,234.15,2025-06-10,2025-07-10,Overdue,24.42,Digital Wallet,Los Angeles
+PAY_000597,USER_0008,James Wilson,Water,456.35,2024-08-18,2024-09-13,Overdue,46.92,Digital Wallet,San Jose
+PAY_000598,USER_0033,William Johnson,Credit Card,194.41,2025-05-12,2025-05-19,Paid,31.67,Bank Transfer,Phoenix
+PAY_000599,USER_0067,Robert Hernandez,Insurance,78.59,2024-10-18,2024-11-07,Paid,39.69,Cash,San Antonio
+PAY_000600,USER_0006,David Johnson,Phone,268.01,2025-03-31,2025-04-19,Paid,0,Cash,Austin
+PAY_000601,USER_0032,Daniel Martinez,Subscription,114.75,2025-06-16,2025-07-11,Overdue,0,Digital Wallet,Phoenix
+PAY_000602,USER_0086,Jennifer Davis,Electricity,257.87,2024-06-20,2024-07-16,Overdue,14.55,Debit Card,Austin
+PAY_000603,USER_0019,James Brown,Electricity,91.91,2024-08-30,2024-09-04,Paid,42.75,Cash,Philadelphia
+PAY_000604,USER_0041,Maria Johnson,Water,77.41,2025-05-01,2025-05-11,Paid,47.79,Debit Card,San Diego
+PAY_000605,USER_0023,Lisa Lopez,Credit Card,304.1,2024-06-27,2024-07-09,Paid,39.06,Bank Transfer,Jacksonville
+PAY_000606,USER_0049,Sarah Smith,Rent,10.06,2024-11-23,2024-12-07,Paid,14.52,Digital Wallet,San Jose
+PAY_000607,USER_0029,Michael Johnson,Rent,133.61,2024-02-27,2024-03-26,Paid,41.52,Bank Transfer,San Jose
+PAY_000608,USER_0037,David Martinez,Phone,145.52,2024-06-13,2024-07-06,Paid,0,Credit Card,Austin
+PAY_000609,USER_0100,Jane Smith,Electricity,145.93,2024-12-13,2024-12-18,Paid,14.8,Cash,Dallas
+PAY_000610,USER_0100,Jane Smith,Water,403.23,2024-05-18,2024-06-09,Overdue,46.81,Digital Wallet,Dallas
+PAY_000611,USER_0077,Daniel Jones,Subscription,170.64,2025-07-11,2025-07-23,Overdue,0,Digital Wallet,San Jose
+PAY_000612,USER_0080,Sarah Jones,Internet,304.6,2025-11-05,2025-11-07,Overdue,31.35,Credit Card,Houston
+PAY_000613,USER_0053,Sarah Lopez,Electricity,271.78,2024-05-05,2024-06-03,Paid,47.99,Digital Wallet,San Diego
+PAY_000614,USER_0014,William Smith,Rent,130.55,2025-06-24,2025-07-18,Overdue,8.64,Cash,San Antonio
+PAY_000615,USER_0093,Michael Garcia,Credit Card,352.16,2024-04-08,2024-04-17,Paid,6.92,Cash,Chicago
+PAY_000616,USER_0042,Jennifer Davis,Rent,124.31,2024-08-01,2024-08-03,Paid,11.3,Cash,Dallas
+PAY_000617,USER_0043,William Miller,Insurance,457.14,2025-04-02,2025-04-06,Paid,7.99,Digital Wallet,Chicago
+PAY_000618,USER_0079,Sarah Martinez,Phone,64.42,2023-12-27,2024-01-24,Overdue,13.9,Bank Transfer,Houston
+PAY_000619,USER_0019,James Brown,Insurance,175.96,2024-11-26,2024-12-11,Overdue,0,Debit Card,Philadelphia
+PAY_000620,USER_0052,John Wilson,Electricity,419.77,2024-09-25,2024-10-13,Paid,0,Credit Card,Dallas
+PAY_000621,USER_0044,Daniel Martinez,Phone,109.44,2025-07-31,2025-08-12,Overdue,14.41,Credit Card,Houston
+PAY_000622,USER_0076,Sarah Martinez,Electricity,481.32,2024-06-04,2024-06-17,Overdue,0,Debit Card,San Antonio
+PAY_000623,USER_0062,Robert Davis,Credit Card,157.89,2024-09-26,2024-10-24,Paid,6.1,Debit Card,San Jose
+PAY_000624,USER_0041,Maria Johnson,Electricity,54.55,2024-07-26,2024-08-10,Paid,28.04,Digital Wallet,San Diego
+PAY_000625,USER_0064,Emily Wilson,Water,178.42,2025-09-27,2025-10-22,Overdue,17.78,Digital Wallet,Philadelphia
+PAY_000626,USER_0022,Lisa Hernandez,Rent,156.27,2024-06-07,2024-06-13,Paid,47.69,Digital Wallet,Austin
+PAY_000627,USER_0099,James Miller,Rent,373.67,2024-01-31,2024-02-13,Overdue,0,Cash,San Antonio
+PAY_000628,USER_0079,Sarah Martinez,Rent,147.77,2025-03-25,2025-03-26,Paid,0,Debit Card,Houston
+PAY_000629,USER_0026,James Hernandez,Insurance,465.23,2025-05-10,2025-05-29,Overdue,0,Cash,San Jose
+PAY_000630,USER_0007,Daniel Rodriguez,Phone,226.66,2025-05-26,2025-06-01,Paid,5.59,Credit Card,San Jose
+PAY_000631,USER_0047,Michael Davis,Subscription,386.99,2025-07-05,2025-07-22,Paid,8.64,Cash,Austin
+PAY_000632,USER_0002,Robert Rodriguez,Rent,398.81,2024-10-30,2024-11-29,Overdue,16.92,Cash,Houston
+PAY_000633,USER_0037,David Martinez,Water,149.57,2024-01-20,2024-02-19,Overdue,40.18,Credit Card,Austin
+PAY_000634,USER_0018,Sarah Martinez,Internet,226.74,2024-03-17,2024-03-31,Overdue,0,Credit Card,Austin
+PAY_000635,USER_0011,Daniel Hernandez,Insurance,405.76,2025-01-24,2025-02-15,Overdue,16.21,Credit Card,Jacksonville
+PAY_000636,USER_0038,Maria Williams,Subscription,317.63,2024-04-27,2024-05-03,Overdue,23.35,Bank Transfer,Los Angeles
+PAY_000637,USER_0016,Lisa Martinez,Phone,441.9,2025-02-10,2025-02-18,Overdue,0,Digital Wallet,San Diego
+PAY_000638,USER_0060,Maria Martinez,Internet,304.8,2024-11-11,2024-11-26,Overdue,0,Bank Transfer,Chicago
+PAY_000639,USER_0027,David Smith,Insurance,174.99,2024-03-07,2024-03-18,Paid,10.08,Debit Card,Dallas
+PAY_000640,USER_0069,Sarah Martinez,Insurance,161.87,2025-07-14,2025-07-27,Paid,43.68,Cash,San Jose
+PAY_000641,USER_0041,Maria Johnson,Insurance,472.11,2024-02-25,2024-03-18,Paid,48.26,Digital Wallet,San Diego
+PAY_000642,USER_0041,Maria Johnson,Rent,282.64,2024-05-18,2024-06-17,Paid,13.88,Bank Transfer,San Diego
+PAY_000643,USER_0004,James Martinez,Phone,240.83,2024-06-27,2024-06-30,Paid,10.35,Digital Wallet,New York
+PAY_000644,USER_0092,John Jones,Water,73.03,2025-09-08,2025-09-26,Overdue,0,Credit Card,Los Angeles
+PAY_000645,USER_0067,Robert Hernandez,Internet,51.73,2024-11-16,2024-11-18,Paid,0,Debit Card,San Antonio
+PAY_000646,USER_0091,Jennifer Garcia,Phone,114.54,2025-09-27,2025-09-28,Overdue,36.22,Digital Wallet,Philadelphia
+PAY_000647,USER_0088,Michael Miller,Water,274.68,2025-02-08,2025-03-02,Overdue,0,Debit Card,Jacksonville
+PAY_000648,USER_0085,David Hernandez,Phone,51.79,2024-11-10,2024-12-03,Overdue,36.06,Credit Card,Chicago
+PAY_000649,USER_0001,Michael Davis,Insurance,99.93,2024-03-27,2024-04-18,Paid,0,Digital Wallet,Chicago
+PAY_000650,USER_0028,Michael Hernandez,Insurance,48.99,2024-09-20,2024-10-07,Overdue,45.66,Cash,Philadelphia
+PAY_000651,USER_0074,Jennifer Martinez,Credit Card,406.76,2024-02-05,2024-02-21,Overdue,36.39,Credit Card,Phoenix
+PAY_000652,USER_0072,Jane Miller,Phone,22.32,2024-09-21,2024-10-20,Overdue,8.25,Cash,Jacksonville
+PAY_000653,USER_0035,Linda Hernandez,Subscription,285.4,2025-01-19,2025-02-11,Paid,19.38,Credit Card,Dallas
+PAY_000654,USER_0086,Jennifer Davis,Internet,169.45,2025-06-28,2025-07-03,Overdue,29.69,Debit Card,Austin
+PAY_000655,USER_0094,James Davis,Rent,414.96,2024-07-09,2024-08-06,Overdue,35.84,Cash,Philadelphia
+PAY_000656,USER_0072,Jane Miller,Internet,21.44,2024-09-13,2024-09-21,Overdue,41.61,Bank Transfer,Jacksonville
+PAY_000657,USER_0061,Sarah Jones,Credit Card,138.8,2024-04-08,2024-05-05,Paid,42.08,Credit Card,Jacksonville
+PAY_000658,USER_0056,Lisa Miller,Insurance,144.15,2024-03-24,2024-04-05,Paid,40.3,Cash,Philadelphia
+PAY_000659,USER_0010,Daniel Wilson,Water,125.52,2024-01-31,2024-02-15,Paid,0,Bank Transfer,San Diego
+PAY_000660,USER_0068,James Brown,Rent,367.35,2025-04-16,2025-04-28,Overdue,12.62,Credit Card,Houston
+PAY_000661,USER_0041,Maria Johnson,Water,319.97,2025-03-29,2025-04-02,Overdue,0,Credit Card,San Diego
+PAY_000662,USER_0031,Maria Johnson,Water,409.01,2024-06-11,2024-06-23,Overdue,0,Digital Wallet,Houston
+PAY_000663,USER_0042,Jennifer Davis,Rent,212.76,2024-01-27,2024-02-09,Overdue,0,Bank Transfer,Dallas
+PAY_000664,USER_0077,Daniel Jones,Credit Card,234.77,2024-03-03,2024-03-05,Overdue,41.88,Digital Wallet,San Jose
+PAY_000665,USER_0035,Linda Hernandez,Phone,452.14,2025-09-19,2025-10-09,Overdue,31.85,Bank Transfer,Dallas
+PAY_000666,USER_0039,John Lopez,Credit Card,460.17,2024-07-29,2024-08-13,Overdue,45.68,Credit Card,Houston
+PAY_000667,USER_0047,Michael Davis,Internet,89.2,2024-08-30,2024-09-23,Overdue,49.34,Cash,Austin
+PAY_000668,USER_0068,James Brown,Water,200.95,2024-09-16,2024-09-30,Paid,0,Debit Card,Houston
+PAY_000669,USER_0048,Sarah Wilson,Insurance,441.41,2025-06-13,2025-06-24,Overdue,0,Credit Card,San Antonio
+PAY_000670,USER_0093,Michael Garcia,Water,101.28,2025-05-24,2025-06-21,Paid,19.99,Bank Transfer,Chicago
+PAY_000671,USER_0039,John Lopez,Phone,490.33,2024-05-24,2024-06-10,Overdue,17.09,Digital Wallet,Houston
+PAY_000672,USER_0098,Emily Jones,Subscription,461.57,2025-09-16,2025-09-23,Overdue,0,Cash,Philadelphia
+PAY_000673,USER_0020,Robert Lopez,Subscription,358.36,2024-02-05,2024-02-17,Paid,11.99,Bank Transfer,Los Angeles
+PAY_000674,USER_0089,Robert Garcia,Internet,393.47,2025-08-28,2025-09-07,Paid,39.62,Cash,Chicago
+PAY_000675,USER_0040,Maria Johnson,Phone,405.84,2025-06-17,2025-06-19,Paid,0,Digital Wallet,Houston
+PAY_000676,USER_0066,Linda Garcia,Subscription,473.3,2025-01-26,2025-02-04,Paid,10.76,Credit Card,Dallas
+PAY_000677,USER_0052,John Wilson,Phone,187.57,2024-01-16,2024-01-24,Overdue,19.2,Digital Wallet,Dallas
+PAY_000678,USER_0096,James Johnson,Insurance,288.6,2025-01-30,2025-02-02,Overdue,27.0,Cash,New York
+PAY_000679,USER_0090,David Johnson,Credit Card,72.21,2024-10-01,2024-10-25,Overdue,24.74,Digital Wallet,San Diego
+PAY_000680,USER_0039,John Lopez,Electricity,36.64,2024-06-01,2024-06-23,Paid,0,Bank Transfer,Houston
+PAY_000681,USER_0048,Sarah Wilson,Phone,317.92,2023-12-20,2024-01-18,Paid,0,Cash,San Antonio
+PAY_000682,USER_0006,David Johnson,Electricity,444.3,2024-05-22,2024-06-14,Overdue,12.11,Debit Card,Austin
+PAY_000683,USER_0013,Robert Lopez,Subscription,450.87,2024-05-17,2024-06-14,Paid,0,Bank Transfer,New York
+PAY_000684,USER_0053,Sarah Lopez,Insurance,320.24,2025-10-13,2025-10-18,Paid,18.95,Credit Card,San Diego
+PAY_000685,USER_0037,David Martinez,Subscription,241.83,2024-06-09,2024-07-07,Paid,0,Digital Wallet,Austin
+PAY_000686,USER_0019,James Brown,Rent,154.3,2024-08-08,2024-08-26,Overdue,0,Bank Transfer,Philadelphia
+PAY_000687,USER_0055,John Johnson,Rent,336.41,2025-10-24,2025-10-28,Paid,44.53,Bank Transfer,San Antonio
+PAY_000688,USER_0066,Linda Garcia,Water,454.25,2025-10-12,2025-11-01,Overdue,15.7,Cash,Dallas
+PAY_000689,USER_0097,Linda Brown,Insurance,393.75,2024-07-06,2024-07-20,Paid,0,Digital Wallet,Dallas
+PAY_000690,USER_0065,Linda Lopez,Rent,279.31,2024-02-05,2024-02-11,Paid,37.72,Bank Transfer,Dallas
+PAY_000691,USER_0018,Sarah Martinez,Water,54.61,2024-12-05,2024-12-09,Overdue,0,Bank Transfer,Austin
+PAY_000692,USER_0075,Jane Hernandez,Water,473.57,2025-03-27,2025-04-09,Overdue,17.92,Bank Transfer,San Antonio
+PAY_000693,USER_0093,Michael Garcia,Phone,477.48,2024-08-16,2024-09-13,Paid,0,Cash,Chicago
+PAY_000694,USER_0031,Maria Johnson,Insurance,29.95,2024-08-16,2024-09-02,Paid,19.3,Digital Wallet,Houston
+PAY_000695,USER_0075,Jane Hernandez,Rent,162.41,2024-06-21,2024-07-13,Paid,36.52,Bank Transfer,San Antonio
+PAY_000696,USER_0077,Daniel Jones,Phone,273.92,2024-01-29,2024-02-06,Overdue,0,Credit Card,San Jose
+PAY_000697,USER_0039,John Lopez,Electricity,350.22,2024-08-13,2024-08-21,Paid,0,Cash,Houston
+PAY_000698,USER_0095,Linda Miller,Internet,437.87,2025-02-19,2025-03-06,Overdue,13.8,Debit Card,Jacksonville
+PAY_000699,USER_0029,Michael Johnson,Water,442.83,2024-02-13,2024-02-18,Paid,0,Debit Card,San Jose
+PAY_000700,USER_0047,Michael Davis,Water,447.32,2024-05-07,2024-05-14,Overdue,0,Digital Wallet,Austin
+PAY_000701,USER_0023,Lisa Lopez,Credit Card,86.44,2024-10-27,2024-11-05,Overdue,47.62,Debit Card,Jacksonville
+PAY_000702,USER_0001,Michael Davis,Insurance,386.06,2025-10-30,2025-11-10,Overdue,22.79,Digital Wallet,Chicago
+PAY_000703,USER_0051,Jennifer Williams,Insurance,313.32,2024-09-28,2024-10-28,Overdue,20.13,Debit Card,Chicago
+PAY_000704,USER_0045,David Hernandez,Subscription,356.0,2024-06-08,2024-06-15,Overdue,36.01,Bank Transfer,Jacksonville
+PAY_000705,USER_0033,William Johnson,Water,46.05,2024-12-06,2024-12-08,Overdue,0,Bank Transfer,Phoenix
+PAY_000706,USER_0091,Jennifer Garcia,Credit Card,247.99,2024-09-03,2024-09-11,Overdue,0,Credit Card,Philadelphia
+PAY_000707,USER_0053,Sarah Lopez,Credit Card,375.73,2024-02-18,2024-03-02,Paid,31.14,Cash,San Diego
+PAY_000708,USER_0012,Lisa Williams,Insurance,378.45,2024-04-14,2024-04-23,Paid,21.68,Credit Card,Jacksonville
+PAY_000709,USER_0089,Robert Garcia,Insurance,339.03,2025-02-10,2025-02-13,Paid,19.39,Credit Card,Chicago
+PAY_000710,USER_0057,James Brown,Rent,197.05,2024-05-07,2024-05-18,Paid,18.94,Bank Transfer,New York
+PAY_000711,USER_0063,Jennifer Smith,Insurance,476.49,2025-06-21,2025-07-07,Paid,38.51,Digital Wallet,San Jose
+PAY_000712,USER_0051,Jennifer Williams,Rent,442.9,2024-08-13,2024-09-11,Overdue,27.03,Debit Card,Chicago
+PAY_000713,USER_0072,Jane Miller,Water,264.08,2024-06-18,2024-07-07,Overdue,25.7,Debit Card,Jacksonville
+PAY_000714,USER_0073,Sarah Johnson,Credit Card,288.71,2024-12-17,2024-12-18,Paid,24.47,Credit Card,Phoenix
+PAY_000715,USER_0075,Jane Hernandez,Electricity,200.6,2025-05-26,2025-06-19,Overdue,31.2,Bank Transfer,San Antonio
+PAY_000716,USER_0059,Emily Davis,Phone,269.53,2025-04-29,2025-05-27,Overdue,44.51,Cash,New York
+PAY_000717,USER_0062,Robert Davis,Phone,190.16,2024-05-18,2024-06-13,Overdue,0,Cash,San Jose
+PAY_000718,USER_0031,Maria Johnson,Insurance,374.08,2025-08-08,2025-08-26,Paid,0,Bank Transfer,Houston
+PAY_000719,USER_0096,James Johnson,Water,121.16,2024-06-07,2024-06-17,Overdue,33.65,Debit Card,New York
+PAY_000720,USER_0096,James Johnson,Water,482.02,2025-07-27,2025-08-11,Paid,0,Cash,New York
+PAY_000721,USER_0039,John Lopez,Phone,493.2,2025-10-10,2025-11-02,Overdue,0,Bank Transfer,Houston
+PAY_000722,USER_0031,Maria Johnson,Insurance,27.08,2024-04-28,2024-05-01,Overdue,21.14,Credit Card,Houston
+PAY_000723,USER_0026,James Hernandez,Water,356.44,2024-11-27,2024-12-18,Overdue,43.8,Digital Wallet,San Jose
+PAY_000724,USER_0061,Sarah Jones,Rent,269.64,2024-09-12,2024-10-09,Overdue,0,Cash,Jacksonville
+PAY_000725,USER_0100,Jane Smith,Electricity,370.01,2024-05-06,2024-05-15,Paid,36.24,Bank Transfer,Dallas
+PAY_000726,USER_0027,David Smith,Phone,40.66,2024-02-29,2024-03-16,Paid,33.31,Bank Transfer,Dallas
+PAY_000727,USER_0079,Sarah Martinez,Subscription,358.51,2024-05-21,2024-05-25,Overdue,0,Debit Card,Houston
+PAY_000728,USER_0008,James Wilson,Subscription,117.95,2024-02-17,2024-03-12,Paid,11.61,Debit Card,San Jose
+PAY_000729,USER_0047,Michael Davis,Insurance,49.83,2025-06-09,2025-06-17,Overdue,19.28,Credit Card,Austin
+PAY_000730,USER_0053,Sarah Lopez,Rent,167.63,2024-09-01,2024-09-10,Paid,26.96,Cash,San Diego
+PAY_000731,USER_0028,Michael Hernandez,Water,139.31,2025-07-09,2025-08-07,Paid,37.17,Debit Card,Philadelphia
+PAY_000732,USER_0092,John Jones,Electricity,367.78,2025-02-05,2025-03-05,Paid,39.87,Cash,Los Angeles
+PAY_000733,USER_0049,Sarah Smith,Electricity,189.73,2024-04-03,2024-04-10,Overdue,35.78,Bank Transfer,San Jose
+PAY_000734,USER_0022,Lisa Hernandez,Rent,384.46,2024-01-28,2024-02-16,Overdue,0,Bank Transfer,Austin
+PAY_000735,USER_0022,Lisa Hernandez,Water,301.15,2023-12-19,2024-01-13,Overdue,30.57,Bank Transfer,Austin
+PAY_000736,USER_0080,Sarah Jones,Insurance,175.71,2025-10-04,2025-10-24,Overdue,28.58,Credit Card,Houston
+PAY_000737,USER_0015,Jennifer Jones,Phone,302.73,2023-12-20,2024-01-09,Paid,14.57,Credit Card,San Diego
+PAY_000738,USER_0028,Michael Hernandez,Rent,50.15,2024-07-27,2024-07-29,Overdue,15.97,Bank Transfer,Philadelphia
+PAY_000739,USER_0058,Maria Garcia,Phone,382.64,2025-08-09,2025-08-11,Overdue,30.11,Digital Wallet,Los Angeles
+PAY_000740,USER_0097,Linda Brown,Electricity,317.22,2024-03-28,2024-04-12,Paid,29.47,Cash,Dallas
+PAY_000741,USER_0066,Linda Garcia,Electricity,96.92,2024-10-29,2024-11-14,Paid,6.38,Bank Transfer,Dallas
+PAY_000742,USER_0020,Robert Lopez,Water,295.38,2024-10-29,2024-11-14,Overdue,30.15,Digital Wallet,Los Angeles
+PAY_000743,USER_0026,James Hernandez,Phone,217.93,2024-10-23,2024-11-01,Overdue,34.31,Cash,San Jose
+PAY_000744,USER_0085,David Hernandez,Water,417.53,2024-09-11,2024-09-24,Paid,31.38,Digital Wallet,Chicago
+PAY_000745,USER_0039,John Lopez,Water,365.18,2024-08-18,2024-08-20,Paid,26.71,Digital Wallet,Houston
+PAY_000746,USER_0059,Emily Davis,Electricity,226.01,2025-08-28,2025-09-09,Paid,49.45,Credit Card,New York
+PAY_000747,USER_0064,Emily Wilson,Internet,184.41,2025-09-03,2025-09-15,Overdue,32.83,Bank Transfer,Philadelphia
+PAY_000748,USER_0070,Emily Hernandez,Phone,77.39,2024-03-12,2024-04-05,Paid,0,Debit Card,Dallas
+PAY_000749,USER_0095,Linda Miller,Credit Card,215.79,2024-03-03,2024-03-12,Overdue,44.93,Digital Wallet,Jacksonville
+PAY_000750,USER_0078,John Johnson,Insurance,103.7,2025-07-22,2025-08-10,Paid,0,Digital Wallet,New York
+PAY_000751,USER_0096,James Johnson,Water,233.85,2025-06-29,2025-07-18,Paid,0,Debit Card,New York
+PAY_000752,USER_0037,David Martinez,Water,263.41,2025-08-30,2025-09-02,Paid,14.67,Bank Transfer,Austin
+PAY_000753,USER_0018,Sarah Martinez,Rent,185.35,2025-01-15,2025-02-09,Paid,22.81,Credit Card,Austin
+PAY_000754,USER_0078,John Johnson,Insurance,144.17,2024-09-30,2024-10-16,Paid,7.18,Bank Transfer,New York
+PAY_000755,USER_0017,Emily Miller,Credit Card,258.4,2024-02-29,2024-03-06,Paid,32.19,Cash,Phoenix
+PAY_000756,USER_0039,John Lopez,Electricity,270.07,2024-05-17,2024-05-25,Overdue,46.26,Credit Card,Houston
+PAY_000757,USER_0072,Jane Miller,Water,360.93,2024-02-19,2024-03-14,Paid,43.75,Debit Card,Jacksonville
+PAY_000758,USER_0057,James Brown,Phone,497.05,2024-03-15,2024-04-14,Paid,0,Bank Transfer,New York
+PAY_000759,USER_0091,Jennifer Garcia,Rent,297.18,2024-04-13,2024-05-04,Overdue,0,Debit Card,Philadelphia
+PAY_000760,USER_0068,James Brown,Subscription,231.08,2025-08-29,2025-09-23,Overdue,40.54,Credit Card,Houston
+PAY_000761,USER_0064,Emily Wilson,Insurance,294.06,2025-09-21,2025-09-25,Paid,0,Debit Card,Philadelphia
+PAY_000762,USER_0092,John Jones,Credit Card,353.14,2025-03-31,2025-04-08,Overdue,0,Debit Card,Los Angeles
+PAY_000763,USER_0060,Maria Martinez,Internet,456.61,2024-01-31,2024-02-04,Paid,45.33,Debit Card,Chicago
+PAY_000764,USER_0077,Daniel Jones,Rent,211.7,2025-08-17,2025-08-28,Paid,21.87,Cash,San Jose
+PAY_000765,USER_0050,David Hernandez,Water,410.31,2024-08-12,2024-08-15,Paid,0,Debit Card,San Diego
+PAY_000766,USER_0029,Michael Johnson,Rent,425.11,2025-09-09,2025-09-28,Overdue,11.76,Cash,San Jose
+PAY_000767,USER_0029,Michael Johnson,Insurance,170.46,2024-03-04,2024-03-07,Overdue,27.42,Cash,San Jose
+PAY_000768,USER_0066,Linda Garcia,Credit Card,30.74,2025-02-26,2025-03-20,Overdue,0,Debit Card,Dallas
+PAY_000769,USER_0069,Sarah Martinez,Electricity,305.65,2024-11-23,2024-12-11,Overdue,22.72,Digital Wallet,San Jose
+PAY_000770,USER_0015,Jennifer Jones,Credit Card,51.82,2025-05-03,2025-05-09,Paid,36.61,Digital Wallet,San Diego
+PAY_000771,USER_0009,Maria Williams,Electricity,407.71,2025-06-07,2025-07-07,Overdue,39.94,Bank Transfer,San Diego
+PAY_000772,USER_0021,Linda Jones,Electricity,357.75,2024-09-24,2024-10-11,Overdue,10.14,Cash,San Jose
+PAY_000773,USER_0087,Jennifer Williams,Electricity,448.46,2025-01-11,2025-01-28,Paid,37.7,Credit Card,Los Angeles
+PAY_000774,USER_0077,Daniel Jones,Phone,324.32,2024-05-24,2024-06-15,Paid,0,Bank Transfer,San Jose
+PAY_000775,USER_0082,Emily Wilson,Internet,358.46,2024-10-30,2024-11-21,Paid,41.07,Cash,Los Angeles
+PAY_000776,USER_0038,Maria Williams,Phone,202.94,2024-12-30,2025-01-15,Paid,34.77,Cash,Los Angeles
+PAY_000777,USER_0043,William Miller,Credit Card,99.74,2024-02-07,2024-02-17,Overdue,10.61,Credit Card,Chicago
+PAY_000778,USER_0023,Lisa Lopez,Credit Card,464.23,2025-06-28,2025-07-08,Paid,0,Digital Wallet,Jacksonville
+PAY_000779,USER_0030,Robert Miller,Internet,485.96,2025-07-17,2025-07-20,Paid,36.85,Debit Card,Chicago
+PAY_000780,USER_0073,Sarah Johnson,Subscription,115.1,2024-01-30,2024-02-11,Paid,0,Debit Card,Phoenix
+PAY_000781,USER_0082,Emily Wilson,Rent,240.2,2024-08-21,2024-09-06,Overdue,42.09,Digital Wallet,Los Angeles
+PAY_000782,USER_0008,James Wilson,Insurance,336.09,2024-06-26,2024-07-06,Overdue,20.33,Credit Card,San Jose
+PAY_000783,USER_0072,Jane Miller,Electricity,170.36,2025-02-06,2025-03-08,Paid,38.92,Digital Wallet,Jacksonville
+PAY_000784,USER_0032,Daniel Martinez,Credit Card,52.69,2024-01-15,2024-01-18,Paid,28.14,Credit Card,Phoenix
+PAY_000785,USER_0014,William Smith,Phone,491.89,2024-05-17,2024-06-04,Paid,11.92,Digital Wallet,San Antonio
+PAY_000786,USER_0099,James Miller,Electricity,288.45,2025-05-27,2025-06-10,Paid,38.64,Cash,San Antonio
+PAY_000787,USER_0088,Michael Miller,Insurance,120.04,2025-02-20,2025-03-08,Paid,33.03,Digital Wallet,Jacksonville
+PAY_000788,USER_0080,Sarah Jones,Internet,403.55,2024-05-15,2024-06-05,Overdue,8.73,Debit Card,Houston
+PAY_000789,USER_0095,Linda Miller,Phone,386.97,2025-10-09,2025-10-11,Paid,45.94,Debit Card,Jacksonville
+PAY_000790,USER_0041,Maria Johnson,Water,151.93,2024-11-13,2024-12-08,Overdue,43.62,Digital Wallet,San Diego
+PAY_000791,USER_0046,Emily Garcia,Water,220.68,2024-12-11,2024-12-23,Overdue,40.87,Debit Card,Austin
+PAY_000792,USER_0003,James Davis,Phone,96.03,2025-01-20,2025-02-16,Paid,20.12,Bank Transfer,Houston
+PAY_000793,USER_0090,David Johnson,Insurance,486.43,2024-05-12,2024-05-31,Overdue,0,Digital Wallet,San Diego
+PAY_000794,USER_0062,Robert Davis,Rent,245.55,2025-10-20,2025-11-01,Overdue,41.09,Bank Transfer,San Jose
+PAY_000795,USER_0095,Linda Miller,Insurance,243.94,2025-08-25,2025-09-06,Overdue,18.64,Credit Card,Jacksonville
+PAY_000796,USER_0019,James Brown,Subscription,66.96,2024-09-30,2024-10-20,Paid,34.76,Debit Card,Philadelphia
+PAY_000797,USER_0006,David Johnson,Rent,435.55,2025-04-22,2025-05-02,Paid,0,Debit Card,Austin
+PAY_000798,USER_0036,Emily Davis,Internet,46.22,2024-12-28,2025-01-18,Paid,38.56,Debit Card,Phoenix
+PAY_000799,USER_0041,Maria Johnson,Water,196.84,2024-03-01,2024-03-29,Paid,11.94,Debit Card,San Diego
+PAY_000800,USER_0095,Linda Miller,Phone,449.53,2024-11-29,2024-12-17,Overdue,49.35,Credit Card,Jacksonville
+PAY_000801,USER_0014,William Smith,Rent,192.42,2024-10-31,2024-11-19,Overdue,38.89,Debit Card,San Antonio
+PAY_000802,USER_0058,Maria Garcia,Water,108.13,2024-01-23,2024-02-03,Paid,29.95,Cash,Los Angeles
+PAY_000803,USER_0015,Jennifer Jones,Phone,113.64,2024-07-16,2024-07-25,Paid,11.75,Cash,San Diego
+PAY_000804,USER_0052,John Wilson,Internet,435.98,2024-08-09,2024-09-08,Paid,12.23,Debit Card,Dallas
+PAY_000805,USER_0084,Jennifer Smith,Water,232.67,2025-09-24,2025-10-08,Overdue,0,Debit Card,Philadelphia
+PAY_000806,USER_0066,Linda Garcia,Electricity,384.99,2025-07-08,2025-07-23,Overdue,18.09,Cash,Dallas
+PAY_000807,USER_0045,David Hernandez,Electricity,419.09,2025-07-12,2025-07-14,Paid,0,Credit Card,Jacksonville
+PAY_000808,USER_0032,Daniel Martinez,Phone,218.27,2023-12-15,2024-01-05,Paid,6.87,Digital Wallet,Phoenix
+PAY_000809,USER_0023,Lisa Lopez,Rent,26.03,2024-05-23,2024-06-20,Overdue,20.36,Cash,Jacksonville
+PAY_000810,USER_0080,Sarah Jones,Subscription,64.42,2024-01-27,2024-01-28,Overdue,0,Credit Card,Houston
+PAY_000811,USER_0058,Maria Garcia,Water,47.77,2024-11-22,2024-11-23,Overdue,45.22,Cash,Los Angeles
+PAY_000812,USER_0035,Linda Hernandez,Phone,414.93,2024-09-15,2024-10-11,Overdue,0,Digital Wallet,Dallas
+PAY_000813,USER_0039,John Lopez,Subscription,381.33,2025-11-04,2025-11-08,Overdue,19.01,Credit Card,Houston
+PAY_000814,USER_0037,David Martinez,Insurance,127.57,2025-07-16,2025-07-19,Paid,22.2,Bank Transfer,Austin
+PAY_000815,USER_0098,Emily Jones,Insurance,189.85,2025-10-16,2025-10-28,Paid,26.34,Cash,Philadelphia
+PAY_000816,USER_0095,Linda Miller,Phone,113.7,2025-04-25,2025-04-28,Overdue,0,Cash,Jacksonville
+PAY_000817,USER_0015,Jennifer Jones,Insurance,39.16,2025-02-13,2025-02-18,Paid,21.45,Debit Card,San Diego
+PAY_000818,USER_0006,David Johnson,Insurance,378.28,2024-01-24,2024-01-25,Paid,0,Digital Wallet,Austin
+PAY_000819,USER_0044,Daniel Martinez,Internet,385.25,2025-05-19,2025-06-16,Paid,9.48,Digital Wallet,Houston
+PAY_000820,USER_0033,William Johnson,Insurance,53.75,2024-06-07,2024-06-23,Overdue,40.28,Debit Card,Phoenix
+PAY_000821,USER_0004,James Martinez,Rent,130.55,2025-07-14,2025-07-17,Paid,33.06,Digital Wallet,New York
+PAY_000822,USER_0009,Maria Williams,Internet,44.5,2024-09-06,2024-10-03,Paid,17.15,Credit Card,San Diego
+PAY_000823,USER_0097,Linda Brown,Electricity,316.15,2024-01-10,2024-02-08,Overdue,43.92,Debit Card,Dallas
+PAY_000824,USER_0006,David Johnson,Rent,197.84,2024-03-27,2024-04-17,Paid,23.1,Digital Wallet,Austin
+PAY_000825,USER_0057,James Brown,Insurance,211.59,2025-06-22,2025-07-05,Overdue,42.77,Credit Card,New York
+PAY_000826,USER_0043,William Miller,Phone,289.41,2024-08-25,2024-09-19,Overdue,8.14,Credit Card,Chicago
+PAY_000827,USER_0083,Linda Davis,Internet,433.25,2024-10-02,2024-10-11,Overdue,0,Credit Card,San Antonio
+PAY_000828,USER_0001,Michael Davis,Electricity,251.28,2025-02-15,2025-02-26,Overdue,0,Credit Card,Chicago
+PAY_000829,USER_0044,Daniel Martinez,Water,165.46,2024-11-03,2024-11-23,Overdue,19.0,Debit Card,Houston
+PAY_000830,USER_0008,James Wilson,Subscription,314.8,2025-09-08,2025-09-12,Overdue,0,Cash,San Jose
+PAY_000831,USER_0084,Jennifer Smith,Internet,60.65,2024-03-03,2024-03-12,Paid,0,Debit Card,Philadelphia
+PAY_000832,USER_0025,Michael Jones,Internet,145.23,2024-07-25,2024-08-22,Overdue,22.22,Credit Card,Dallas
+PAY_000833,USER_0013,Robert Lopez,Phone,76.68,2025-07-23,2025-08-10,Paid,0,Cash,New York
+PAY_000834,USER_0007,Daniel Rodriguez,Phone,77.62,2024-09-18,2024-10-11,Paid,0,Debit Card,San Jose
+PAY_000835,USER_0046,Emily Garcia,Credit Card,227.13,2024-06-14,2024-06-27,Overdue,0,Credit Card,Austin
+PAY_000836,USER_0012,Lisa Williams,Insurance,317.89,2024-05-24,2024-06-19,Overdue,38.17,Cash,Jacksonville
+PAY_000837,USER_0054,Sarah Wilson,Water,444.15,2025-03-21,2025-04-08,Overdue,26.41,Cash,Los Angeles
+PAY_000838,USER_0012,Lisa Williams,Insurance,319.13,2024-04-22,2024-05-08,Paid,0,Bank Transfer,Jacksonville
+PAY_000839,USER_0031,Maria Johnson,Internet,422.78,2025-05-13,2025-05-24,Paid,13.52,Cash,Houston
+PAY_000840,USER_0011,Daniel Hernandez,Phone,419.62,2024-09-03,2024-10-02,Paid,23.01,Digital Wallet,Jacksonville
+PAY_000841,USER_0054,Sarah Wilson,Rent,350.11,2024-06-29,2024-07-03,Paid,41.15,Credit Card,Los Angeles
+PAY_000842,USER_0079,Sarah Martinez,Electricity,10.44,2023-12-13,2024-01-02,Overdue,32.11,Credit Card,Houston
+PAY_000843,USER_0091,Jennifer Garcia,Subscription,128.92,2025-02-25,2025-02-26,Overdue,0,Cash,Philadelphia
+PAY_000844,USER_0021,Linda Jones,Rent,31.16,2025-07-08,2025-07-31,Overdue,37.93,Digital Wallet,San Jose
+PAY_000845,USER_0052,John Wilson,Rent,22.18,2025-10-14,2025-10-23,Paid,48.59,Bank Transfer,Dallas
+PAY_000846,USER_0073,Sarah Johnson,Internet,357.37,2024-09-15,2024-09-28,Paid,26.68,Credit Card,Phoenix
+PAY_000847,USER_0021,Linda Jones,Water,45.4,2025-08-03,2025-09-01,Overdue,30.09,Cash,San Jose
+PAY_000848,USER_0033,William Johnson,Phone,28.15,2025-10-05,2025-10-07,Paid,26.93,Debit Card,Phoenix
+PAY_000849,USER_0080,Sarah Jones,Phone,497.8,2024-03-13,2024-03-18,Paid,17.08,Cash,Houston
+PAY_000850,USER_0021,Linda Jones,Rent,12.77,2024-09-21,2024-10-16,Overdue,49.93,Digital Wallet,San Jose
+PAY_000851,USER_0036,Emily Davis,Internet,76.68,2024-04-22,2024-05-21,Overdue,46.1,Cash,Phoenix
+PAY_000852,USER_0026,James Hernandez,Rent,350.66,2024-03-28,2024-04-15,Paid,5.12,Credit Card,San Jose
+PAY_000853,USER_0098,Emily Jones,Credit Card,39.74,2024-01-17,2024-01-20,Paid,21.03,Bank Transfer,Philadelphia
+PAY_000854,USER_0023,Lisa Lopez,Phone,295.34,2024-09-29,2024-10-21,Overdue,38.5,Bank Transfer,Jacksonville
+PAY_000855,USER_0030,Robert Miller,Credit Card,108.43,2024-02-08,2024-03-05,Paid,31.91,Debit Card,Chicago
+PAY_000856,USER_0056,Lisa Miller,Electricity,133.87,2025-09-22,2025-10-06,Paid,0,Debit Card,Philadelphia
+PAY_000857,USER_0095,Linda Miller,Rent,255.86,2024-06-07,2024-06-08,Paid,0,Bank Transfer,Jacksonville
+PAY_000858,USER_0025,Michael Jones,Insurance,446.39,2025-07-19,2025-08-17,Paid,0,Debit Card,Dallas
+PAY_000859,USER_0019,James Brown,Phone,307.45,2024-04-16,2024-05-13,Paid,44.54,Credit Card,Philadelphia
+PAY_000860,USER_0055,John Johnson,Electricity,100.83,2024-01-10,2024-01-28,Overdue,49.98,Digital Wallet,San Antonio
+PAY_000861,USER_0092,John Jones,Water,243.44,2024-04-11,2024-04-21,Paid,6.62,Credit Card,Los Angeles
+PAY_000862,USER_0095,Linda Miller,Internet,305.77,2024-09-20,2024-10-10,Overdue,35.42,Digital Wallet,Jacksonville
+PAY_000863,USER_0045,David Hernandez,Electricity,475.35,2025-02-26,2025-03-27,Paid,7.25,Credit Card,Jacksonville
+PAY_000864,USER_0021,Linda Jones,Credit Card,226.52,2025-02-18,2025-02-19,Paid,46.98,Cash,San Jose
+PAY_000865,USER_0019,James Brown,Electricity,466.55,2025-04-11,2025-04-30,Paid,0,Bank Transfer,Philadelphia
+PAY_000866,USER_0092,John Jones,Rent,181.74,2024-08-09,2024-08-17,Overdue,24.73,Cash,Los Angeles
+PAY_000867,USER_0056,Lisa Miller,Water,293.17,2024-06-02,2024-06-28,Paid,0,Debit Card,Philadelphia
+PAY_000868,USER_0098,Emily Jones,Subscription,363.09,2024-02-10,2024-02-23,Overdue,0,Bank Transfer,Philadelphia
+PAY_000869,USER_0041,Maria Johnson,Water,480.96,2025-05-09,2025-05-30,Overdue,45.43,Cash,San Diego
+PAY_000870,USER_0003,James Davis,Credit Card,58.87,2024-05-20,2024-05-25,Overdue,9.42,Bank Transfer,Houston
+PAY_000871,USER_0052,John Wilson,Internet,112.52,2024-09-24,2024-09-28,Paid,12.63,Digital Wallet,Dallas
+PAY_000872,USER_0002,Robert Rodriguez,Phone,332.85,2024-12-14,2024-12-31,Overdue,11.75,Cash,Houston
+PAY_000873,USER_0095,Linda Miller,Water,377.18,2024-06-22,2024-07-10,Overdue,31.28,Cash,Jacksonville
+PAY_000874,USER_0013,Robert Lopez,Electricity,100.96,2024-09-07,2024-09-30,Paid,0,Digital Wallet,New York
+PAY_000875,USER_0059,Emily Davis,Internet,211.45,2024-04-04,2024-04-25,Paid,21.4,Digital Wallet,New York
+PAY_000876,USER_0009,Maria Williams,Credit Card,103.22,2025-09-26,2025-10-09,Paid,0,Debit Card,San Diego
+PAY_000877,USER_0073,Sarah Johnson,Subscription,74.2,2024-04-03,2024-04-10,Overdue,6.95,Cash,Phoenix
+PAY_000878,USER_0058,Maria Garcia,Insurance,405.56,2025-08-02,2025-08-14,Paid,0,Bank Transfer,Los Angeles
+PAY_000879,USER_0092,John Jones,Internet,427.58,2024-09-18,2024-09-30,Paid,17.5,Debit Card,Los Angeles
+PAY_000880,USER_0036,Emily Davis,Subscription,132.81,2023-12-24,2024-01-02,Paid,29.93,Cash,Phoenix
+PAY_000881,USER_0061,Sarah Jones,Water,246.72,2025-09-21,2025-10-18,Overdue,0,Cash,Jacksonville
+PAY_000882,USER_0010,Daniel Wilson,Insurance,303.31,2025-08-10,2025-08-20,Overdue,0,Debit Card,San Diego
+PAY_000883,USER_0080,Sarah Jones,Water,71.27,2025-10-07,2025-10-25,Paid,6.17,Cash,Houston
+PAY_000884,USER_0040,Maria Johnson,Phone,334.67,2024-11-28,2024-12-02,Paid,0,Cash,Houston
+PAY_000885,USER_0053,Sarah Lopez,Internet,327.32,2024-02-04,2024-02-14,Paid,39.31,Bank Transfer,San Diego
+PAY_000886,USER_0009,Maria Williams,Subscription,93.82,2024-03-25,2024-04-14,Overdue,0,Bank Transfer,San Diego
+PAY_000887,USER_0077,Daniel Jones,Phone,166.01,2025-08-09,2025-08-12,Paid,36.35,Cash,San Jose
+PAY_000888,USER_0013,Robert Lopez,Rent,98.89,2023-12-23,2024-01-19,Overdue,29.03,Cash,New York
+PAY_000889,USER_0095,Linda Miller,Insurance,32.99,2024-03-10,2024-03-27,Paid,13.58,Digital Wallet,Jacksonville
+PAY_000890,USER_0096,James Johnson,Rent,425.44,2025-09-14,2025-09-18,Overdue,6.39,Cash,New York
+PAY_000891,USER_0074,Jennifer Martinez,Water,415.77,2024-11-17,2024-11-21,Paid,0,Credit Card,Phoenix
+PAY_000892,USER_0081,Sarah Rodriguez,Phone,445.18,2024-09-06,2024-10-05,Paid,26.64,Debit Card,Dallas
+PAY_000893,USER_0009,Maria Williams,Internet,314.68,2024-08-01,2024-08-11,Paid,20.54,Digital Wallet,San Diego
+PAY_000894,USER_0085,David Hernandez,Phone,194.75,2024-03-09,2024-03-27,Paid,22.24,Credit Card,Chicago
+PAY_000895,USER_0042,Jennifer Davis,Insurance,436.28,2023-12-19,2024-01-04,Overdue,15.08,Debit Card,Dallas
+PAY_000896,USER_0005,James Smith,Subscription,94.39,2024-12-28,2025-01-12,Overdue,22.69,Digital Wallet,Austin
+PAY_000897,USER_0029,Michael Johnson,Credit Card,191.21,2025-10-09,2025-10-18,Overdue,48.03,Debit Card,San Jose
+PAY_000898,USER_0012,Lisa Williams,Electricity,431.01,2024-11-27,2024-12-03,Paid,22.63,Digital Wallet,Jacksonville
+PAY_000899,USER_0083,Linda Davis,Insurance,211.36,2024-09-14,2024-10-11,Paid,24.84,Debit Card,San Antonio
+PAY_000900,USER_0028,Michael Hernandez,Rent,120.08,2025-08-01,2025-08-14,Overdue,0,Digital Wallet,Philadelphia
+PAY_000901,USER_0063,Jennifer Smith,Internet,315.4,2024-05-10,2024-05-14,Overdue,32.99,Credit Card,San Jose
+PAY_000902,USER_0010,Daniel Wilson,Water,479.87,2025-03-28,2025-04-13,Paid,46.85,Credit Card,San Diego
+PAY_000903,USER_0093,Michael Garcia,Insurance,251.79,2024-06-07,2024-06-24,Paid,0,Digital Wallet,Chicago
+PAY_000904,USER_0077,Daniel Jones,Internet,106.59,2024-06-25,2024-07-25,Paid,0,Cash,San Jose
+PAY_000905,USER_0095,Linda Miller,Credit Card,419.02,2025-06-25,2025-07-04,Overdue,0,Bank Transfer,Jacksonville
+PAY_000906,USER_0048,Sarah Wilson,Credit Card,128.5,2025-09-05,2025-09-12,Paid,35.13,Cash,San Antonio
+PAY_000907,USER_0071,Linda Jones,Insurance,399.39,2024-08-08,2024-09-07,Overdue,0,Credit Card,Dallas
+PAY_000908,USER_0061,Sarah Jones,Water,400.04,2024-12-25,2025-01-24,Paid,6.81,Debit Card,Jacksonville
+PAY_000909,USER_0080,Sarah Jones,Insurance,110.1,2024-07-04,2024-07-14,Paid,0,Credit Card,Houston
+PAY_000910,USER_0026,James Hernandez,Water,364.76,2024-04-24,2024-05-09,Overdue,48.16,Bank Transfer,San Jose
+PAY_000911,USER_0080,Sarah Jones,Phone,182.04,2024-02-11,2024-02-15,Paid,0,Debit Card,Houston
+PAY_000912,USER_0031,Maria Johnson,Phone,280.66,2024-03-10,2024-03-25,Paid,0,Credit Card,Houston
+PAY_000913,USER_0086,Jennifer Davis,Subscription,453.74,2024-03-18,2024-04-06,Paid,46.9,Credit Card,Austin
+PAY_000914,USER_0047,Michael Davis,Insurance,486.53,2024-06-01,2024-06-14,Overdue,0,Bank Transfer,Austin
+PAY_000915,USER_0081,Sarah Rodriguez,Rent,373.55,2024-02-27,2024-03-20,Paid,25.76,Cash,Dallas
+PAY_000916,USER_0042,Jennifer Davis,Water,88.55,2024-06-12,2024-06-15,Overdue,30.99,Cash,Dallas
+PAY_000917,USER_0059,Emily Davis,Internet,16.11,2024-09-09,2024-09-24,Paid,19.1,Debit Card,New York
+PAY_000918,USER_0086,Jennifer Davis,Electricity,136.8,2024-04-25,2024-05-01,Overdue,0,Debit Card,Austin
+PAY_000919,USER_0082,Emily Wilson,Electricity,22.66,2024-06-19,2024-07-09,Overdue,0,Bank Transfer,Los Angeles
+PAY_000920,USER_0075,Jane Hernandez,Insurance,295.04,2024-06-19,2024-07-10,Paid,0,Bank Transfer,San Antonio
+PAY_000921,USER_0064,Emily Wilson,Insurance,234.27,2024-01-15,2024-02-10,Paid,0,Digital Wallet,Philadelphia
+PAY_000922,USER_0082,Emily Wilson,Phone,331.53,2025-08-19,2025-08-20,Overdue,0,Credit Card,Los Angeles
+PAY_000923,USER_0075,Jane Hernandez,Credit Card,64.67,2025-07-29,2025-08-05,Overdue,0,Bank Transfer,San Antonio
+PAY_000924,USER_0005,James Smith,Credit Card,221.4,2025-05-17,2025-06-13,Overdue,5.68,Bank Transfer,Austin
+PAY_000925,USER_0097,Linda Brown,Internet,332.18,2024-03-14,2024-04-09,Paid,16.05,Cash,Dallas
+PAY_000926,USER_0004,James Martinez,Water,54.78,2024-02-26,2024-03-16,Paid,15.15,Bank Transfer,New York
+PAY_000927,USER_0024,Michael Johnson,Internet,321.79,2025-03-02,2025-03-20,Overdue,0,Cash,Los Angeles
+PAY_000928,USER_0003,James Davis,Credit Card,66.75,2025-04-20,2025-04-24,Paid,36.93,Bank Transfer,Houston
+PAY_000929,USER_0074,Jennifer Martinez,Electricity,206.25,2025-01-14,2025-01-25,Paid,0,Debit Card,Phoenix
+PAY_000930,USER_0084,Jennifer Smith,Credit Card,20.93,2024-09-08,2024-09-16,Overdue,17.27,Cash,Philadelphia
+PAY_000931,USER_0084,Jennifer Smith,Water,423.15,2024-01-12,2024-01-22,Overdue,37.87,Credit Card,Philadelphia
+PAY_000932,USER_0034,James Wilson,Electricity,452.99,2025-07-19,2025-08-06,Overdue,41.73,Debit Card,Los Angeles
+PAY_000933,USER_0094,James Davis,Phone,378.99,2025-03-05,2025-03-18,Paid,0,Cash,Philadelphia
+PAY_000934,USER_0091,Jennifer Garcia,Subscription,120.11,2025-03-29,2025-04-22,Overdue,0,Debit Card,Philadelphia
+PAY_000935,USER_0095,Linda Miller,Credit Card,116.09,2025-08-01,2025-08-11,Overdue,47.85,Cash,Jacksonville
+PAY_000936,USER_0069,Sarah Martinez,Insurance,34.08,2025-05-02,2025-05-13,Paid,9.91,Debit Card,San Jose
+PAY_000937,USER_0070,Emily Hernandez,Phone,217.18,2024-05-05,2024-05-21,Overdue,33.7,Digital Wallet,Dallas
+PAY_000938,USER_0023,Lisa Lopez,Credit Card,434.8,2025-03-01,2025-03-03,Overdue,34.02,Bank Transfer,Jacksonville
+PAY_000939,USER_0100,Jane Smith,Insurance,63.7,2024-11-21,2024-11-27,Overdue,0,Bank Transfer,Dallas
+PAY_000940,USER_0004,James Martinez,Phone,365.48,2025-06-07,2025-06-12,Overdue,40.2,Credit Card,New York
+PAY_000941,USER_0099,James Miller,Subscription,64.73,2024-05-19,2024-05-23,Paid,19.25,Digital Wallet,San Antonio
+PAY_000942,USER_0055,John Johnson,Water,109.01,2025-05-04,2025-05-06,Paid,0,Credit Card,San Antonio
+PAY_000943,USER_0024,Michael Johnson,Rent,461.53,2025-09-14,2025-10-12,Overdue,15.85,Debit Card,Los Angeles
+PAY_000944,USER_0085,David Hernandez,Electricity,464.39,2025-02-13,2025-02-18,Paid,5.91,Digital Wallet,Chicago
+PAY_000945,USER_0046,Emily Garcia,Subscription,399.32,2024-06-05,2024-06-25,Paid,15.6,Credit Card,Austin
+PAY_000946,USER_0043,William Miller,Credit Card,233.7,2024-10-06,2024-10-29,Overdue,17.17,Debit Card,Chicago
+PAY_000947,USER_0014,William Smith,Water,46.43,2025-04-20,2025-05-07,Overdue,10.01,Bank Transfer,San Antonio
+PAY_000948,USER_0029,Michael Johnson,Insurance,112.95,2024-04-06,2024-05-04,Paid,48.8,Credit Card,San Jose
+PAY_000949,USER_0011,Daniel Hernandez,Subscription,77.52,2024-04-22,2024-05-18,Paid,18.77,Bank Transfer,Jacksonville
+PAY_000950,USER_0062,Robert Davis,Phone,76.15,2025-07-20,2025-08-07,Overdue,43.11,Bank Transfer,San Jose
+PAY_000951,USER_0030,Robert Miller,Credit Card,155.5,2025-05-11,2025-05-17,Overdue,43.2,Cash,Chicago
+PAY_000952,USER_0082,Emily Wilson,Internet,381.22,2025-02-10,2025-02-21,Overdue,9.31,Debit Card,Los Angeles
+PAY_000953,USER_0022,Lisa Hernandez,Water,155.25,2024-03-26,2024-04-14,Paid,17.8,Digital Wallet,Austin
+PAY_000954,USER_0023,Lisa Lopez,Subscription,408.22,2024-09-15,2024-09-26,Overdue,0,Digital Wallet,Jacksonville
+PAY_000955,USER_0026,James Hernandez,Insurance,167.66,2024-06-07,2024-06-15,Overdue,45.65,Digital Wallet,San Jose
+PAY_000956,USER_0040,Maria Johnson,Credit Card,331.77,2024-05-12,2024-05-21,Paid,12.84,Bank Transfer,Houston
+PAY_000957,USER_0052,John Wilson,Rent,253.88,2025-04-28,2025-05-13,Overdue,45.2,Credit Card,Dallas
+PAY_000958,USER_0036,Emily Davis,Electricity,201.77,2025-03-05,2025-03-14,Paid,0,Credit Card,Phoenix
+PAY_000959,USER_0029,Michael Johnson,Credit Card,143.02,2025-01-26,2025-02-25,Overdue,16.41,Credit Card,San Jose
+PAY_000960,USER_0059,Emily Davis,Water,368.18,2024-03-28,2024-04-04,Paid,38.93,Cash,New York
+PAY_000961,USER_0083,Linda Davis,Insurance,416.54,2025-06-29,2025-07-01,Overdue,0,Cash,San Antonio
+PAY_000962,USER_0031,Maria Johnson,Subscription,290.68,2024-09-16,2024-09-23,Paid,7.02,Debit Card,Houston
+PAY_000963,USER_0065,Linda Lopez,Water,265.08,2024-11-06,2024-11-13,Overdue,0,Cash,Dallas
+PAY_000964,USER_0046,Emily Garcia,Rent,17.31,2024-08-24,2024-09-05,Overdue,16.92,Digital Wallet,Austin
+PAY_000965,USER_0091,Jennifer Garcia,Phone,404.54,2025-07-31,2025-08-03,Paid,19.29,Credit Card,Philadelphia
+PAY_000966,USER_0069,Sarah Martinez,Internet,416.6,2025-06-12,2025-07-01,Overdue,0,Debit Card,San Jose
+PAY_000967,USER_0088,Michael Miller,Electricity,36.64,2024-04-26,2024-05-12,Paid,28.39,Credit Card,Jacksonville
+PAY_000968,USER_0016,Lisa Martinez,Insurance,41.63,2024-11-16,2024-12-02,Paid,49.55,Debit Card,San Diego
+PAY_000969,USER_0089,Robert Garcia,Subscription,33.66,2024-11-13,2024-12-03,Overdue,0,Bank Transfer,Chicago
+PAY_000970,USER_0068,James Brown,Rent,206.24,2024-09-07,2024-09-09,Paid,41.35,Bank Transfer,Houston
+PAY_000971,USER_0086,Jennifer Davis,Insurance,160.17,2024-02-01,2024-02-12,Paid,0,Digital Wallet,Austin
+PAY_000972,USER_0071,Linda Jones,Credit Card,308.58,2024-04-14,2024-05-07,Overdue,0,Digital Wallet,Dallas
+PAY_000973,USER_0013,Robert Lopez,Water,134.99,2025-05-15,2025-06-06,Paid,35.57,Credit Card,New York
+PAY_000974,USER_0049,Sarah Smith,Internet,479.95,2024-08-31,2024-09-03,Paid,0,Debit Card,San Jose
+PAY_000975,USER_0026,James Hernandez,Credit Card,483.68,2024-05-22,2024-06-01,Paid,30.11,Debit Card,San Jose
+PAY_000976,USER_0004,James Martinez,Credit Card,275.32,2025-07-21,2025-08-09,Paid,49.53,Digital Wallet,New York
+PAY_000977,USER_0028,Michael Hernandez,Credit Card,353.19,2024-03-20,2024-04-10,Paid,14.57,Digital Wallet,Philadelphia
+PAY_000978,USER_0096,James Johnson,Phone,286.01,2025-05-16,2025-05-28,Overdue,36.98,Digital Wallet,New York
+PAY_000979,USER_0006,David Johnson,Electricity,74.4,2025-03-23,2025-04-18,Paid,23.74,Credit Card,Austin
+PAY_000980,USER_0055,John Johnson,Credit Card,274.13,2024-08-10,2024-08-21,Overdue,21.21,Debit Card,San Antonio
+PAY_000981,USER_0008,James Wilson,Insurance,289.95,2024-07-29,2024-08-13,Overdue,0,Credit Card,San Jose
+PAY_000982,USER_0079,Sarah Martinez,Internet,322.53,2025-01-14,2025-01-26,Overdue,0,Bank Transfer,Houston
+PAY_000983,USER_0009,Maria Williams,Water,362.72,2025-08-29,2025-09-05,Overdue,46.59,Debit Card,San Diego
+PAY_000984,USER_0036,Emily Davis,Phone,250.77,2025-01-15,2025-02-07,Paid,33.65,Cash,Phoenix
+PAY_000985,USER_0039,John Lopez,Electricity,188.89,2024-09-03,2024-09-22,Paid,0,Bank Transfer,Houston
+PAY_000986,USER_0064,Emily Wilson,Water,163.88,2024-03-24,2024-04-22,Paid,16.7,Cash,Philadelphia
+PAY_000987,USER_0044,Daniel Martinez,Phone,442.02,2025-05-17,2025-05-24,Paid,38.18,Cash,Houston
+PAY_000988,USER_0005,James Smith,Rent,124.42,2024-02-12,2024-02-15,Overdue,38.53,Debit Card,Austin
+PAY_000989,USER_0045,David Hernandez,Insurance,204.77,2024-01-18,2024-02-17,Paid,0,Credit Card,Jacksonville
+PAY_000990,USER_0060,Maria Martinez,Rent,453.23,2025-10-07,2025-10-26,Overdue,25.62,Digital Wallet,Chicago
+PAY_000991,USER_0099,James Miller,Internet,458.66,2024-03-24,2024-03-30,Paid,45.93,Cash,San Antonio
+PAY_000992,USER_0051,Jennifer Williams,Internet,343.08,2025-07-06,2025-07-18,Paid,23.93,Debit Card,Chicago
+PAY_000993,USER_0043,William Miller,Rent,487.12,2025-01-11,2025-01-25,Paid,0,Cash,Chicago
+PAY_000994,USER_0067,Robert Hernandez,Rent,346.05,2025-03-26,2025-04-22,Paid,0,Credit Card,San Antonio
+PAY_000995,USER_0027,David Smith,Subscription,281.35,2025-04-19,2025-05-19,Overdue,0,Debit Card,Dallas
+PAY_000996,USER_0098,Emily Jones,Water,202.39,2025-07-04,2025-07-05,Overdue,17.97,Debit Card,Philadelphia
+PAY_000997,USER_0040,Maria Johnson,Subscription,40.13,2024-08-27,2024-09-20,Overdue,44.39,Bank Transfer,Houston
+PAY_000998,USER_0023,Lisa Lopez,Water,480.9,2025-06-14,2025-07-10,Overdue,0,Bank Transfer,Jacksonville
+PAY_000999,USER_0052,John Wilson,Subscription,336.38,2024-01-07,2024-02-01,Paid,15.2,Debit Card,Dallas
+PAY_001000,USER_0049,Sarah Smith,Credit Card,319.99,2024-07-19,2024-07-31,Overdue,0,Debit Card,San Jose
